@@ -11,6 +11,12 @@ Ein digitales Tagebuch für Musikliebhaber. Nutzer*innen können gehörte Songs 
 - Exportfunktion (z. B. als PDF)
 - Optional: Progressive Web App (PWA) mit Offlinefunktion
 
+### Forschungsfragen
+1. „Wie kann eine Webanwendung zur Musikreflexion gestaltet werden, um das persönliche Musikerleben langfristig zu fördern und zu dokumentieren?“
+2. „Welche technischen Herausforderungen und Potenziale ergeben sich bei der Integration der Spotify API in eine progressive Web App zur persönlichen Musikdokumentation?“
+3. „Wie kann eine Webanwendung für Musikjournalismus gestaltet werden, um persönliche Musikrezeption visuell und emotional nachvollziehbar abzubilden?“
+4. „Wie kann eine barrierearme Musik-Webanwendung gestaltet werden, die persönliche Musikpräferenzen erfasst und zugänglich aufbereitet?“
+
 ### Concept Map (Themenfeld-Cluster)
 ![Praxisprojekt - Concept Map _ Themenfeldcluster](https://github.com/user-attachments/assets/5b3828b7-1b8a-4639-8e43-3539704db009)
 
