@@ -1,0 +1,36 @@
+## 🎧 Idee 1: Musikjournal-Webapp
+
+### Kurzbeschreibung
+Ein digitales Tagebuch für Musikliebhaber. Nutzer*innen können gehörte Songs oder Alben festhalten, bewerten, beschreiben und später darauf zurückblicken – ähnlich wie ein Lesetagebuch, nur für Musik.
+
+### Mögliche Features
+- Song- oder Album-Tracking (manuell oder via Spotify API)
+- Persönliche Notizen und Bewertungen
+- Visualisierung der Hörgewohnheiten (z. B. Lieblingsgenre im Monat)
+- Filter- und Suchfunktion
+- Exportfunktion (z. B. als PDF)
+- Optional: Progressive Web App (PWA) mit Offlinefunktion
+
+### Concept Map (Themenfeld-Cluster)
+![Praxisprojekt - Concept Map _ Themenfeldcluster](https://github.com/user-attachments/assets/5b3828b7-1b8a-4639-8e43-3539704db009)
+
+---
+
+## ♿ Idee 2: Barrierefreier Musikplayer (Webanwendung)
+
+### Kurzbeschreibung
+Ein bewusst barrierefreier Web-Musikplayer für Menschen mit Einschränkungen. Ziel ist eine einfach zugängliche, inklusive Anwendung zur Musikwiedergabe.
+
+### Mögliche Features
+- Einfache Steuerung (Play, Pause, Lautstärke, etc.)
+- Tastaturbedienung und Screenreader-Kompatibilität
+- Große, kontrastreiche Bedienelemente
+- Optionale Sprachsteuerung oder Sprachausgabe
+- Mobile Nutzung mit PWA-Funktion (Offlinefähigkeit, Homescreen)
+
+### Concept Map (Themenfeld-Cluster)
+![Praxisprojekt - Concept Map _ Themenfeldcluster-2](https://github.com/user-attachments/assets/2f0f8a56-29e9-403c-bbd9-8592a4e9f53c)
+
+---
+
+*Letztes Update: 06. Mai 2025*
