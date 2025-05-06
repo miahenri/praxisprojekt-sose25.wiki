@@ -34,6 +34,12 @@ Ein bewusst barrierefreier Web-Musikplayer für Menschen mit Einschränkungen. Z
 - Optionale Sprachsteuerung oder Sprachausgabe
 - Mobile Nutzung mit PWA-Funktion (Offlinefähigkeit, Homescreen)
 
+### Forschungsfragen
+1. „Welche Gestaltungsprinzipien sind für die barrierefreie Nutzung eines webbasierten Musikplayers essenziell – insbesondere für Menschen mit visuellen oder motorischen Einschränkungen?“
+2. „Wie kann ein Web-Musikplayer entwickelt werden, der auch für Nutzer*innen mit Sehbehinderung intuitiv und selbstbestimmt bedienbar ist?“
+3. „Wie kann ein Musikplayer so gestaltet werden, dass er auch für Menschen mit kognitiven Einschränkungen leicht verständlich und bedienbar ist?“
+4. „Welche Technologien und Designmuster eignen sich zur Umsetzung eines barrierefreien, sprachgesteuerten Musikplayers als Webanwendung?“
+
 ### Concept Map (Themenfeld-Cluster)
 ![Praxisprojekt - Concept Map _ Themenfeldcluster-2](https://github.com/user-attachments/assets/2f0f8a56-29e9-403c-bbd9-8592a4e9f53c)
 
