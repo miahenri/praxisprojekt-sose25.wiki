@@ -6,7 +6,7 @@ Der Fokus liegt auf einem klar strukturierten, minimalistischen Interface und de
 
 ---
 
-## Geplantes Erscheinungsbild / UI
+## Geplantes Erscheinungsbild
 
 - Große, klar erkennbare Schaltflächen (z. B. Play, Pause, Lautstärke)
 - Sichtbare Fokus-Rahmen zur Orientierung bei Tastaturbedienung
