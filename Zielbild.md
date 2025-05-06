@@ -6,7 +6,7 @@ Der Fokus liegt auf einem klar strukturierten, minimalistischen Interface und de
 
 ---
 
-## 🖼️ Geplantes Erscheinungsbild / UI
+## Geplantes Erscheinungsbild / UI
 
 - Große, klar erkennbare Schaltflächen (z. B. Play, Pause, Lautstärke)
 - Sichtbare Fokus-Rahmen zur Orientierung bei Tastaturbedienung
@@ -16,7 +16,7 @@ Der Fokus liegt auf einem klar strukturierten, minimalistischen Interface und de
 
 ---
 
-## ⚙️ Geplante Funktionen
+## Geplante Funktionen
 
 - Wiedergabe von Audiodateien
 - Zentrale Steuerfunktionen:  
@@ -33,14 +33,14 @@ Der Fokus liegt auf einem klar strukturierten, minimalistischen Interface und de
 
 ---
 
-## 🧩 Barrierefreiheits-Anforderungen (WCAG 2.1)
+## Barrierefreiheits-Anforderungen (WCAG 2.1)
 
 Fokus auf Anforderungen für Nutzer*innen mit motorischen Einschränkungen:
 https://www.w3.org/TR/WCAG22/#contrast-minimum
 
 ---
 
-## 📦 Erwartetes Ergebnis
+## Erwartetes Ergebnis
 
 Am Ende des Projekts soll eine funktionale Musikplayer-Webanwendung vorliegen, die:
 
