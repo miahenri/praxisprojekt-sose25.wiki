@@ -1,4 +1,4 @@
-** Termin 1 - 30.04.25
+## Termin 1 - 30.04.25
 - Themenvorschläge ausgearbeitet
 - Concept Maps 
 - Mögliche Forschungsfragen
