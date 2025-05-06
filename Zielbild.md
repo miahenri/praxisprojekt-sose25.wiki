@@ -1,5 +1,3 @@
-# 🎯 Zielsetzung – Barrierefreier Musikplayer
-
 ## Projektübersicht
 
 Ziel dieses Projekts ist die Entwicklung einer **barrierearmen Webanwendung zur Musikwiedergabe**, die speziell für Menschen mit **motorischen Einschränkungen** leicht verständlich und bedienbar ist. Die Anwendung soll eine reduzierte Benutzeroberfläche bieten und **vollständig ohne Maus, ausschließlich über die Tastatur** bedienbar sein.
