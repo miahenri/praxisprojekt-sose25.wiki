@@ -6,7 +6,7 @@ Der Fokus liegt auf einem klar strukturierten, minimalistischen Interface und de
 
 ---
 
-## Geplantes Erscheinungsbild
+## Mögliches Erscheinungsbild
 
 - Große, klar erkennbare Schaltflächen (z. B. Play, Pause, Lautstärke)
 - Sichtbare Fokus-Rahmen zur Orientierung bei Tastaturbedienung
@@ -47,8 +47,7 @@ https://www.w3.org/TR/WCAG22/#contrast-minimum
 | 2.4.11    | Focus Not Obscured (Minimum)         | AA     | Fokussierte Elemente dürfen nicht vollständig durch andere Inhalte verdeckt werden.          |
 | 2.4.12    | Focus Not Obscured (Enhanced)        | AAA    | Fokussierte Elemente müssen vollständig sichtbar sein.                                        |
 | 2.4.13    | Focus Appearance                     | AAA    | Der Tastaturfokus muss visuell klar erkennbar sein.                                          |
-| 3.3.7     | Redundant Entry                      | A      | Informationen müssen nicht mehrfach eingegeben werden.  
-|                                    
+| 3.3.7     | Redundant Entry                      | A      | Informationen müssen nicht mehrfach eingegeben werden.                                 
 
 ### Grundlegende WCAG-Kriterien mit Relevanz für motorisch eingeschränkte Nutzer
 
@@ -61,14 +60,14 @@ https://www.w3.org/TR/WCAG22/#contrast-minimum
 | 2.4.7     | Sichtbarer Fokus                     | AA     | Der Tastaturfokus muss immer sichtbar sein.                                                  |
 | 3.2.1     | Bei Fokus keine Kontextänderung      | A      | Fokus darf keine unerwarteten Änderungen auslösen.                                           |
 | 3.2.2     | Bei Eingabe keine Überraschung       | A      | Formulareingaben dürfen keine automatischen Aktionen auslösen.                               |
-| 3.3.1     | Fehlererkennung                      | A      | Fehler müssen eindeutig erkannt und benannt werden.                                          |
+| 3.3.1     | Fehlererkennung                      | A      | Fehler müssen eindeutig erkannt und benannt werden.                                          
 
 
 ---
 
 ## Erwartetes Ergebnis
 
-Am Ende des Projekts soll eine funktionale Musikplayer-Webanwendung vorliegen, die:
+Am Ende des Projekts soll eine funktionale Musikplayer-Website vorliegen, die:
 
 - sich auf **wesentliche Interaktionen** beschränkt
 - vollständig ohne Maus steuerbar ist
