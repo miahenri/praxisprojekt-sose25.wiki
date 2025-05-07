@@ -1,4 +1,4 @@
-## 🧩 Problemfeld & Kontext
+## Problemfeld & Kontext
 
 Digitale Musikplattformen wie Spotify, YouTube Music oder Apple Music sind heute allgegenwärtig und bieten umfangreiche Funktionen zur Musikwiedergabe. Dennoch zeigen sich bei der Bedienung durch Nutzer*innen mit **motorischen Einschränkungen** erhebliche Barrieren: Viele zentrale Funktionen sind nur schwer oder gar nicht ohne Mausbedienung zugänglich. Gerade bei feinmotorischen Einschränkungen, Lähmungen oder Krankheiten wie Parkinson oder ALS ist das ein gravierendes Hindernis für digitale Teilhabe.
 
