@@ -40,49 +40,29 @@ https://www.w3.org/TR/WCAG22/#contrast-minimum
 
 ### Spezifische WCAG 2.2-Kriterien für motorische Barrierefreiheit
 
-**2.5.7 Dragging Movements (Level AA)**  
-Funktionen, die Ziehbewegungen erfordern (z. B. Drag-and-Drop), müssen auch auf andere Weise ausführbar sein.
-
-**2.5.8 Target Size (Minimum) (Level AA)**  
-Interaktive Bedienelemente müssen mindestens 24×24 CSS-Pixel groß sein, sofern keine Ausnahme zutrifft.
-
-**2.4.11 Focus Not Obscured (Minimum) (Level AA)**  
-Fokussierte Elemente dürfen nicht vollständig durch andere Inhalte verdeckt werden.
-
-**2.4.12 Focus Not Obscured (Enhanced) (Level AAA)**  
-Fokussierte Elemente müssen vollständig sichtbar sein.
-
-**2.4.13 Focus Appearance (Level AAA)**  
-Der Tastaturfokus muss visuell klar erkennbar sein (z. B. durch Kontrast, Größe, Umriss).
-
-**3.3.7 Redundant Entry (Level A)**  
-Nutzer müssen Informationen, die sie bereits eingegeben haben, nicht erneut eingeben (z. B. in Formularprozessen).
+| Kriterium | Name                                 | Level | Beschreibung                                                                                  |
+|-----------|--------------------------------------|--------|-----------------------------------------------------------------------------------------------|
+| 2.5.7     | Dragging Movements                   | AA     | Funktionen, die Ziehbewegungen erfordern, müssen auch auf andere Weise ausführbar sein.      |
+| 2.5.8     | Target Size (Minimum)                | AA     | Interaktive Bedienelemente müssen mindestens 24×24 CSS-Pixel groß sein.                      |
+| 2.4.11    | Focus Not Obscured (Minimum)         | AA     | Fokussierte Elemente dürfen nicht vollständig durch andere Inhalte verdeckt werden.          |
+| 2.4.12    | Focus Not Obscured (Enhanced)        | AAA    | Fokussierte Elemente müssen vollständig sichtbar sein.                                        |
+| 2.4.13    | Focus Appearance                     | AAA    | Der Tastaturfokus muss visuell klar erkennbar sein.                                          |
+| 3.3.7     | Redundant Entry                      | A      | Informationen müssen nicht mehrfach eingegeben werden.  
+|                                    
 
 ### Grundlegende WCAG-Kriterien mit Relevanz für motorisch eingeschränkte Nutzer
 
-**2.1.1 Tastatur (Level A)**  
-Alle Funktionen einer Website müssen über die Tastatur zugänglich sein, ohne Mausbedienung.
+| Kriterium | Name                                 | Level | Beschreibung                                                                                  |
+|-----------|--------------------------------------|--------|-----------------------------------------------------------------------------------------------|
+| 2.1.1     | Tastatur                             | A      | Alle Funktionen müssen ohne Maus bedienbar sein.                                             |
+| 2.1.2     | Keine Tastatur-Falle                 | A      | Verlassen eines Elements mit der Tastatur muss möglich sein.                                 |
+| 2.4.1     | Blöcke überspringen                  | A      | Mechanismen zum Überspringen wiederholter Inhalte müssen vorhanden sein.                     |
+| 2.4.3     | Fokus-Reihenfolge                    | A      | Fokusreihenfolge muss logisch und vorhersehbar sein.                                         |
+| 2.4.7     | Sichtbarer Fokus                     | AA     | Der Tastaturfokus muss immer sichtbar sein.                                                  |
+| 3.2.1     | Bei Fokus keine Kontextänderung      | A      | Fokus darf keine unerwarteten Änderungen auslösen.                                           |
+| 3.2.2     | Bei Eingabe keine Überraschung       | A      | Formulareingaben dürfen keine automatischen Aktionen auslösen.                               |
+| 3.3.1     | Fehlererkennung                      | A      | Fehler müssen eindeutig erkannt und benannt werden.                                          |
 
-**2.1.2 Keine Tastatur-Falle (Level A)**  
-Tastatur-Nutzer dürfen nicht in einem Bedienelement "gefangen" sein. Das Verlassen muss möglich sein.
-
-**2.4.1 Blöcke überspringen (Level A)**  
-Mechanismen zum Überspringen wiederholter Inhalte (z. B. Hauptnavigation) müssen vorhanden sein.
-
-**2.4.3 Fokus-Reihenfolge (Level A)**  
-Die Fokusreihenfolge beim Navigieren mit der Tastatur muss logisch und vorhersehbar sein.
-
-**2.4.7 Sichtbarer Fokus (Level AA)**  
-Der Tastaturfokus muss immer klar sichtbar sein, um die Navigation nachvollziehbar zu machen.
-
-**3.2.1 Bei Fokus keine Kontextänderung (Level A)**  
-Ein Element darf beim Erhalt des Fokus keine unerwartete Änderung der Seite oder des Kontexts auslösen.
-
-**3.2.2 Bei Eingabe keine Überraschung (Level A)**  
-Das Ausfüllen eines Formularfeldes darf keine automatische Aktion (z. B. Weiterleitung) auslösen.
-
-**3.3.1 Fehlererkennung (Level A)**  
-Fehler in Eingaben müssen eindeutig erkannt und benannt werden, um Korrekturen zu ermöglichen.
 
 ---
 
