@@ -20,7 +20,7 @@ Der Fokus liegt auf einem klar strukturierten, minimalistischen Interface und de
 
 - Wiedergabe von Audiodateien
 - Zentrale Steuerfunktionen:  
-  `**Play** / **Pause** / **Vor** / **Zurück** / **Lautstärke**`
+  `Play / Pause / Vor / Zurück / Lautstärke`
 - **Komplette Tastatursteuerung** für alle Interaktionen
 - Intuitive Fokusführung (logische Tab-Reihenfolge)
 - Optionale Favoriten- oder einfache Playlistfunktion
