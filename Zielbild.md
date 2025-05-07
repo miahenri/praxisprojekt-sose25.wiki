@@ -33,7 +33,7 @@ Der Fokus liegt auf einem klar strukturierten, minimalistischen Interface und de
 
 ---
 
-## Barrierefreiheits-Anforderungen (WCAG 2.1)
+## Barrierefreiheits-Anforderungen
 
 Fokus auf Anforderungen für Nutzer*innen mit motorischen Einschränkungen:
 https://www.w3.org/TR/WCAG22/#contrast-minimum
