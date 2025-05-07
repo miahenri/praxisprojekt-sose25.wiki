@@ -1,4 +1,4 @@
-## 🎧 Idee 1: Musikjournal-Webapp
+## Idee 1: Musikjournal-Webapp
 
 ### Kurzbeschreibung
 Ein digitales Tagebuch für Musikliebhaber. Nutzer*innen können gehörte Songs oder Alben festhalten, bewerten, beschreiben und später darauf zurückblicken – ähnlich wie ein Lesetagebuch, nur für Musik.
@@ -22,7 +22,7 @@ Ein digitales Tagebuch für Musikliebhaber. Nutzer*innen können gehörte Songs 
 
 ---
 
-## ♿ Idee 2: Barrierefreier Musikplayer (Webanwendung)
+## Idee 2: Barrierefreier Musikplayer (Webanwendung)
 
 ### Kurzbeschreibung
 Ein bewusst barrierefreier Web-Musikplayer für Menschen mit Einschränkungen. Ziel ist eine einfach zugängliche, inklusive Anwendung zur Musikwiedergabe.
