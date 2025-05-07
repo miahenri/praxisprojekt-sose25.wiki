@@ -1,4 +1,9 @@
-## Termin 1 - 30.04.25
+## 07.05.25
+- Thema + Forschungsfrage geschärft/festgelegt
+- Zielbild erarbeitet
+- Meilensteinplan + Issues geordnet
+
+## 30.04.25
 - Themenvorschläge ausgearbeitet
 - Concept Maps 
 - Mögliche Forschungsfragen
