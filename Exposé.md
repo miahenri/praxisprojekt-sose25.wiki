@@ -11,7 +11,7 @@ Zwar existieren allgemeine Barrierefreiheitsrichtlinien (z. B. **WCAG 2.1**, *
 Ziel dieses Projekts ist die Entwicklung eines **barrierearmen Musikplayers als Webanwendung**, die speziell auf die Anforderungen von Menschen mit **motorischen Einschränkungen** abgestimmt ist. Im Zentrum stehen die Fragen:  
 **„Wie kann ein Musikplayer so gestaltet werden, dass er auch für Menschen mit motorischen Einschränkungen leicht verständlich und bedienbar ist?“**
 
-Die Anwendung wird vollständig **tastaturbedienbar** gestaltet, interaktive Elemente sind deutlich vergrößert, Fokusführung und logische Tabreihenfolge werden explizit umgesetzt. Die Anwendung soll bewusst **reduziert und zugänglich** sein, ohne überflüssige Funktionalität. Eine optionale Erweiterung zur Progressive Web App (PWA) ist vorgesehen.
+Die Anwendung wird vollständig **tastaturbedienbar** gestaltet, interaktive Elemente sind deutlich vergrößert, Fokusführung und logische Tabreihenfolge werden explizit umgesetzt. Die Anwendung soll bewusst **reduziert und zugänglich** sein, ohne überflüssige Funktionalität. Eine optionale Erweiterung zur Progressive Web App (PWA) ist möglich.
 
 ---
 
@@ -40,20 +40,13 @@ Die Anwendung wird vollständig **tastaturbedienbar** gestaltet, interaktive Ele
 
 ### Technologien:
 - HTML, CSS (weitere Tools/Frameworks noch offen)
-- HTML5 Audio API
-- Tastatursteuerung & ARIA-Rollen
-- Optional: Web Speech API, PWA-Technologien (Service Worker, Manifest)
-
-### Kooperationspartner (potenziell):
-- Tests mit Betroffenen oder Rücksprache mit UX-Fachleuten (freiwillig, nicht verpflichtend)
-- Feedback von Kommiliton*innen oder Lehrpersonen
+- weitere Technologien werden in Phase 2 (Prototyp Design & Architektur) festgelegt
 
 ---
 
 ## Motivation
 
-Musik ist ein emotionales Grundbedürfnis – und sollte für alle Menschen unabhängig von körperlichen Voraussetzungen zugänglich sein. Der Zugang zu Medienangeboten ist ein Aspekt digitaler Teilhabe, der in der Entwicklung oft vernachlässigt wird. Als Medieninformatiker bringe ich technisches Wissen, Designverständnis und Nutzerfokus zusammen, um solche Hürden gezielt abzubauen. Dieses Projekt erlaubt es mir, mein Wissen praxisnah anzuwenden und gleichzeitig einen gesellschaftlich relevanten Beitrag zu leisten.
-
+Musik ist ein emotionales Grundbedürfnis – und sollte für alle Menschen unabhängig von körperlichen Voraussetzungen zugänglich sein. Der Zugang zu Medienangeboten ist ein Aspekt digitaler Teilhabe, der in der Entwicklung oft vernachlässigt wird. Medieninformatiker bringen technisches Wissen, Designverständnis und Nutzerfokus zusammen, um solche Hürden gezielt abzubauen. Innerhalb des Praxisprojekts wird dieses Wissen praktisch angewendet und das technische Wissen mit den Vorgaben für eine barrierefreie Webanwendung kombiniert.
 ---
 
 ## Setup, Abhängigkeiten & Meilensteine
@@ -61,8 +54,7 @@ Musik ist ein emotionales Grundbedürfnis – und sollte für alle Menschen unab
 ### Setup:
 - Ein-Personen-Projekt im Rahmen des Praxissemesters
 - Arbeitsumgebung: lokale Webentwicklung (HTML/CSS/JS), GitHub für Versionskontrolle
-- Kooperationspartner: fakultativ UX-Feedback durch Dritte
-- Prüfer: betreuende Lehrperson im Studiengang Medieninformatik
+- Betreuer: Volker Schaefer
 
 ### Meilensteine (vereinfacht):
 1. **Analyse & Planung (bis 24. Mai)**  
@@ -80,13 +72,14 @@ Am Ende soll eine funktionsfähige, barrierearme Webanwendung vorliegen, die:
 
 - Musikdateien abspielen kann,
 - vollständig tastaturbedienbar ist,
-- klare Fokusführung und visuelles Feedback bietet,
-- große, klickbare Interaktionsflächen nutzt,
+- klare Fokusführung und visuelles Feedback bietet
 - und die wichtigsten **WCAG 2.1-Kriterien für motorische Barrierefreiheit erfüllt**.
 
 Die Anwendung soll als statische Website nutzbar sein, kann aber optional zur Progressive Web App erweitert werden.  
-Das Projekt wird durch eine schriftliche Ausarbeitung, technische Dokumentation und Testberichte begleitet und evaluiert.
+Das Projekt wird durch eine schriftliche Ausarbeitung und Projektdokumentation begleitet und evaluiert.
 
 ---
+
+Potentielle Namen: AUDARA (die Hörbare), MILO (Music – Input – Low Barrier – Output)
 
 *Letztes Update: 07. Mai 2025*
