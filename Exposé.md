@@ -75,5 +75,6 @@ Das Projekt wird durch eine schriftliche Ausarbeitung und Projektdokumentation b
 
 --- 
 Potentielle Namen: AUDARA (die Hörbare), MILO (Music – Interface – Low Barrier – Open Access)
+"Music in, barriers out."
 
 *Letztes Update: 08. Mai 2025*
