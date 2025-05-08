@@ -74,6 +74,6 @@ Die Anwendung soll als statische Website nutzbar sein, kann aber optional zur Pr
 Das Projekt wird durch eine schriftliche Ausarbeitung und Projektdokumentation begleitet und evaluiert.
 
 --- 
-Potentielle Namen: AUDARA (die Hörbare), MILO (Music – Input – Low Barrier – Output)
+Potentielle Namen: AUDARA (die Hörbare), MILO (Music – Interface – Low Barrier – Open Access)
 
 *Letztes Update: 08. Mai 2025*
