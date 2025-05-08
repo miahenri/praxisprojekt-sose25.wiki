@@ -73,7 +73,14 @@ Am Ende soll eine funktionsfähige, barrierearme Webanwendung vorliegen, die:
 Die Anwendung soll als statische Website nutzbar sein, kann aber optional zur Progressive Web App erweitert werden.  
 Das Projekt wird durch eine schriftliche Ausarbeitung und Projektdokumentation begleitet und evaluiert.
 
---- 
+
+## Literatur
+
+W3C. (2018). Understanding Success Criterion 2.1.1: Keyboard. World Wide Web Consortium (W3C). https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html
+W3C. (n.d.). Accessibility Fundamentals: Disabilities. Web Accessibility Initiative (WAI). https://www.w3.org/WAI/people-use-web/disabilities/
+
+---
+
 Potentielle Namen: AUDARA (die Hörbare), MILO (Music – Interface – Low Barrier – Open Access)
 "Music in, barriers out."
 
