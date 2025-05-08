@@ -4,7 +4,6 @@ Digitale Musikplattformen wie Spotify, YouTube Music oder Apple Music sind heute
 
 Zwar existieren allgemeine Barrierefreiheitsrichtlinien (z. B. **WCAG 2.1**, **EN 301 549**), doch werden diese in vielen modernen Musikinterfaces nur unzureichend berücksichtigt – vor allem bei der Tastaturnavigation und der Größe von interaktiven Elementen. Die Notwendigkeit barrierearmer Alternativen wächst zudem angesichts des demografischen Wandels und zunehmender digitaler Nutzung auch im höheren Alter.
 
----
 
 ## Ziel + Aufgabenstellung
 
@@ -13,7 +12,6 @@ Ziel dieses Projekts ist die Entwicklung eines **barrierearmen Musikplayers als 
 
 Die Anwendung wird vollständig **tastaturbedienbar** gestaltet, interaktive Elemente sind deutlich vergrößert, Fokusführung und logische Tabreihenfolge werden explizit umgesetzt. Die Anwendung soll bewusst **reduziert und zugänglich** sein, ohne überflüssige Funktionalität. Eine optionale Erweiterung zur Progressive Web App (PWA) ist möglich.
 
----
 
 ## Chancen & Risiken
 
@@ -29,7 +27,6 @@ Die Anwendung wird vollständig **tastaturbedienbar** gestaltet, interaktive Ele
 - Aufwand durch manuelle Barrierefreiheitstests
 - Technische Begrenzungen bei Audio, Browserkompatibilität und eventuellen PWA-Funktionen
 
----
 
 ## Ressourcen
 
@@ -42,12 +39,11 @@ Die Anwendung wird vollständig **tastaturbedienbar** gestaltet, interaktive Ele
 - HTML, CSS (weitere Tools/Frameworks noch offen)
 - weitere Technologien werden in Phase 2 (Prototyp Design & Architektur) festgelegt
 
----
 
 ## Motivation
 
 Musik ist ein emotionales Grundbedürfnis – und sollte für alle Menschen unabhängig von körperlichen Voraussetzungen zugänglich sein. Der Zugang zu Medienangeboten ist ein Aspekt digitaler Teilhabe, der in der Entwicklung oft vernachlässigt wird. Medieninformatiker bringen technisches Wissen, Designverständnis und Nutzerfokus zusammen, um solche Hürden gezielt abzubauen. Innerhalb des Praxisprojekts wird dieses Wissen praktisch angewendet und das technische Wissen mit den Vorgaben für eine barrierefreie Webanwendung kombiniert.
----
+
 
 ## Setup, Abhängigkeiten & Meilensteine
 
@@ -64,7 +60,6 @@ Musik ist ein emotionales Grundbedürfnis – und sollte für alle Menschen unab
 5. **Testing & Dokumentation (bis 5. Juli)**  
 6. **Pufferzeit (bis 9. Juli)**
 
----
 
 ## Arbeitsergebnis
 
@@ -78,8 +73,7 @@ Am Ende soll eine funktionsfähige, barrierearme Webanwendung vorliegen, die:
 Die Anwendung soll als statische Website nutzbar sein, kann aber optional zur Progressive Web App erweitert werden.  
 Das Projekt wird durch eine schriftliche Ausarbeitung und Projektdokumentation begleitet und evaluiert.
 
----
-
+--- 
 Potentielle Namen: AUDARA (die Hörbare), MILO (Music – Input – Low Barrier – Output)
 
 *Letztes Update: 07. Mai 2025*
