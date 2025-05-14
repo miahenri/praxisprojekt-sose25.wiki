@@ -1,5 +1,3 @@
-# Stakeholder-Tabelle – MILO (barrierearmer Musikplayer)
-
 | **Rolle**   | **Bezeichnung**                            | **Objektbereich**                | **Bezug zum System**                            | **Erfordernis an das System**                                   |
 |------------|---------------------------------------------|----------------------------------|--------------------------------------------------|------------------------------------------------------------------|
 | Primär     | Menschen mit motorischen Einschränkungen    | System               | Hauptzielgruppe und direkte Nutzer*innen         | Barrierefreie Nutzung |
