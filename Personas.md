@@ -1,4 +1,5 @@
 ## Martin Scholz - Nutzer
+![image](https://github.com/user-attachments/assets/cf9af127-8e34-42c4-8ad5-744f5af2c57e)
 - Alter: 52 Jahre
 - Geschlecht: Männlich
 - Job Titel: Ehemaliger Werkzeugmechaniker (seit 3 Jahren berentet)
@@ -27,6 +28,7 @@ Laura betreut täglich mehrere Personen mit motorischen Einschränkungen. Häufi
 
 
 ## Tarek Said - Accessibility & Tech
+![image](https://github.com/user-attachments/assets/66951dbd-db9b-4525-82f8-9e6d939fb05a)
 - Alter: 34 Jahre
 - Geschlecht: Männlich
 - Job Titel: Frontend Developer & A11Y-Spezialist bei einer NGO
