@@ -1,5 +1,5 @@
 ## Martin Scholz - Nutzer
-<img src="https://github.com/user-attachments/assets/cf9af127-8e34-42c4-8ad5-744f5af2c57e" width="400px" />
+<img src="https://github.com/user-attachments/assets/cf9af127-8e34-42c4-8ad5-744f5af2c57e" width="400px" /> <br>
 - Alter: 52 Jahre
 - Geschlecht: Männlich
 - Job Titel: Ehemaliger Werkzeugmechaniker (seit 3 Jahren berentet)
@@ -14,7 +14,7 @@ Martin hat durch eine ALS-Diagnose seine feinmotorischen Fähigkeiten stark eing
 
 
 ## Laura Bergmann - Pflege
-<img src="https://github.com/user-attachments/assets/8b3a276d-0c6d-4bac-ada2-845de8a22044" width="400px" />
+<img src="https://github.com/user-attachments/assets/8b3a276d-0c6d-4bac-ada2-845de8a22044" width="400px" /> <br>
 - Alter: 29 Jahre
 - Geschlecht: Weiblich
 - Job Titel: Pflegefachkraft in einem ambulanten Pflegedienst
@@ -29,7 +29,7 @@ Laura betreut täglich mehrere Personen mit motorischen Einschränkungen. Häufi
 
 
 ## Tarek Said - Accessibility & Tech
-<img src="https://github.com/user-attachments/assets/66951dbd-db9b-4525-82f8-9e6d939fb05a" width="400px" />
+<img src="https://github.com/user-attachments/assets/66951dbd-db9b-4525-82f8-9e6d939fb05a" width="400px" /> <br>
 - Alter: 34 Jahre
 - Geschlecht: Männlich
 - Job Titel: Frontend Developer & A11Y-Spezialist bei einer NGO
