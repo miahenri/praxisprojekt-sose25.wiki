@@ -70,3 +70,8 @@ Ein vollständig tastaturbedienbarer Webplayer mit klarer Fokusführung und Scre
 - Screenreader-kompatibel
 - Reines Webprojekt – ohne Installation nutzbar
 - HTML5-Standard → einfach nachvollziehbar, minimalistisch
+
+
+## Fazit
+- Bestehende Lösungen sind überwiegend hardwarebasiert und nicht vollständig tastaturbedienbar.
+- Webbasierte Ansätze wie Weissharts Player sind funktional, aber technisch veraltet und nicht mehr aktiv gepflegt.
