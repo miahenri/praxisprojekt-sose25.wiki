@@ -1,6 +1,6 @@
 ## Martin Scholz - Nutzer
 <img src="https://github.com/user-attachments/assets/cf9af127-8e34-42c4-8ad5-744f5af2c57e" width="400px" /> <br>
-- Alter: 52 Jahre
+- Alter: 62 Jahre
 - Geschlecht: Männlich
 - Job Titel: Ehemaliger Werkzeugmechaniker (seit 3 Jahren berentet)
 - Work Hours: —
