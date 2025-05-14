@@ -72,6 +72,11 @@ Ein vollständig tastaturbedienbarer Webplayer mit klarer Fokusführung und Scre
 - HTML5-Standard → einfach nachvollziehbar, minimalistisch
 
 
+## Weitere ähnliche Lösungen
+- [lift Player](https://smpltec.com/liftplayer-buy-now-us/)
+- [BBrain Musikspieler](https://bbrain.eu/bbrain-muziekspeler/)
+- [the simple music player by iGuerburn](https://www.iguerburn.com/products/dementia-music-player)
+
 ## Fazit
 - Bestehende Lösungen sind überwiegend hardwarebasiert und nicht vollständig tastaturbedienbar.
 - Webbasierte Ansätze wie Weissharts Player sind funktional, aber technisch veraltet und nicht mehr aktiv gepflegt.
