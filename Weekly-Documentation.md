@@ -1,3 +1,6 @@
+## 14.05.25
+- Marktanalyse
+
 ## 07.05.25
 - Thema + Forschungsfrage geschärft/festgelegt
 - Zielbild erarbeitet
