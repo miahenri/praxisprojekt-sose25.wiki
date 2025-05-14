@@ -14,6 +14,7 @@ Martin hat durch eine ALS-Diagnose seine feinmotorischen Fähigkeiten stark eing
 
 
 ## Laura Bergmann - Pflege
+![image](https://github.com/user-attachments/assets/8b3a276d-0c6d-4bac-ada2-845de8a22044)
 - Alter: 29 Jahre
 - Geschlecht: Weiblich
 - Job Titel: Pflegefachkraft in einem ambulanten Pflegedienst
