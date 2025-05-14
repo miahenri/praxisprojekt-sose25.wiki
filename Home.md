@@ -4,7 +4,7 @@
 
 ---
 
-## 📂 Inhaltsverzeichnis
+## Inhaltsverzeichnis
 
 Hier findest du eine Übersicht aller wichtigen Seiten und Dokumente im Wiki:
 
@@ -33,7 +33,7 @@ Hier findest du eine Übersicht aller wichtigen Seiten und Dokumente im Wiki:
 
 ---
 
-## 🧭 Nächste Schritte
+## Nächste Schritte
 
 Weitere geplante Seiten:
 - Architekturentscheidungen (ARDs)
@@ -44,7 +44,7 @@ Weitere geplante Seiten:
 
 ---
 
-## 🔗 Projektstatus
+## Projektstatus
 
 > Stand: **Mai 2025**  
 > Letztes Update: 13. Mai 2025
