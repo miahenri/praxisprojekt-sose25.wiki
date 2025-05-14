@@ -15,7 +15,7 @@ Hier findest du eine Übersicht aller wichtigen Seiten und Dokumente im Wiki:
 🎯 [Zielbild](./Zielbild)  
   *Konkretisierung der Projektziele und Anforderungen*
 
-📄 [Exposé](./Expose)  
+📄 [Exposé](./Exposé)  
   *Ausführliche Projektbeschreibung inkl. Kontext, Aufgabenstellung und Motivation*
 
 📊 [Marktanalyse](./Marktanalyse)  
