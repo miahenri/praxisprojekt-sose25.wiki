@@ -8,27 +8,27 @@
 
 Hier findest du eine Übersicht aller wichtigen Seiten und Dokumente im Wiki:
 
-### 📌 Projektgrundlagen
-- [🧠 Themenfindung](./Themenfindung)  
+### Projektgrundlagen
+🧠 [Themenfindung](./Themenfindung)  
   *Erste Ideensammlung, kreative Ansätze und Auswahlprozess*
 
-- [🎯 Zielbild](./Zielbild)  
+🎯 [Zielbild](./Zielbild)  
   *Konkretisierung der Projektziele und Anforderungen*
 
-- [📄 Exposé](./Expose)  
+📄 [Exposé](./Expose)  
   *Ausführliche Projektbeschreibung inkl. Kontext, Aufgabenstellung und Motivation*
 
-- [📊 Marktanalyse](./Marktanalyse)  
+📊 [Marktanalyse](./Marktanalyse)  
   *Analyse existierender Lösungen im Bereich barrierefreier Musikplayer*
 
 ---
 
-### 🛠 Dokumentation & Entwicklung
+### Dokumentation & Entwicklung
 
-- [📝 Weekly Dokumentation](./Weekly%20Dokumentation)  
+📝 [Weekly Dokumentation](./Weekly-Documentation)  
   *Wöchentliche Fortschritte, Entscheidungen und Reflexionen*
 
-- [📚 Commit Guidelines](./Commit-Guidelines)  
+📚 [Commit Guidelines](./Commit-Guidelines)  
   *Gestaltungsprinzipien und Richtlinien zur barrierefreien UI*
 
 ---
@@ -47,7 +47,7 @@ Weitere geplante Seiten:
 ## 🔗 Projektstatus
 
 > Stand: **Mai 2025**  
-> Letztes Update: _{{Datum manuell oder automatisch einfügen}}_
+> Letztes Update: 13. Mai 2025
 
 ---
 
