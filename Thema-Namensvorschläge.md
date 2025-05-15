@@ -6,4 +6,4 @@ Konzeption eines tastaturbedienbaren Musikplayers zur Förderung digitaler Teilh
 
 Ein zugängliches Audiointerface für das Web: Fokus auf motorische Barrierefreiheit
 
-Prototypische Umsetzung eines tastaturbedienbaren Webplayers im Kontext digitaler Barrierefreiheit
+Prototypische Umsetzung eines tastaturbedienbaren Webplayers im Kontext digitaler Barrierefreiheit (Favorit)
