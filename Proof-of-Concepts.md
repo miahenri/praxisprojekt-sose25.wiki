@@ -1,4 +1,4 @@
-## POC 1 – Tastaturbasierte Wiedergabesteuerung
+## 1 – Tastaturbasierte Wiedergabesteuerung
 
 **Herausforderung und Lösung**  
 Viele Web-Musikplayer setzen auf Mausinteraktion, was für Nutzer*innen mit motorischen Einschränkungen eine erhebliche Barriere darstellt. Um vollständige Tastaturbedienbarkeit sicherzustellen, werden alle zentralen Funktionen (Play, Pause, Skip, Lautstärke) über `keydown`-Events realisiert. Die Funktionen dürfen dabei keine pfadabhängigen Eingaben erfordern, sondern müssen punktuell auslösbar sein (z. B. per Enter oder Leertaste).
@@ -22,7 +22,7 @@ https://www.w3.org/WAI/WCAG22/Understanding/keyboard
 
 ---
 
-## POC 2 – Fokusverlassen per Tastatur
+## 2 – Fokusverlassen per Tastatur
 
 **Herausforderung und Lösung**  
 Viele Anwendungen lassen Nutzer*innen in modalen Fenstern oder Komponenten „stecken“. Die Herausforderung besteht darin, dem Fokus immer eine erkennbare Fluchtmöglichkeit zu geben (z. B. über ESC oder logische Tabreihenfolge). Der Player muss gewährleisten, dass jedes UI-Element auch wieder verlassen werden kann.
@@ -45,7 +45,7 @@ https://www.w3.org/WAI/WCAG22/Understanding/no-keyboard-trap.html
 
 ---
 
-## POC 3 – Fokusführung und Tab-Reihenfolge
+## 3 – Fokusführung und Tab-Reihenfolge
 
 **Herausforderung und Lösung**  
 Die Tastaturnavigation muss logisch und vorhersehbar sein, um Nutzer*innen Orientierung zu geben. Durch konsistente `tabindex`-Werte und eine intuitive Reihenfolge kann die Bedienung effizient erfolgen, ohne Verwirrung oder Sprünge.
@@ -65,7 +65,7 @@ Die Tastaturnavigation muss logisch und vorhersehbar sein, um Nutzer*innen Orien
 
 ---
 
-## POC 4 – Fehlerbehandlung in Formularen
+## 4 – Fehlerbehandlung in Formularen
 
 **Herausforderung und Lösung**  
 Nutzer*innen müssen bei Fehleingaben klare, barrierefreie Rückmeldungen erhalten. Die Herausforderung besteht darin, sowohl visuelles als auch semantisches Feedback zu geben (Farben + Screenreader-Feedback). Fehlermeldungen müssen verständlich, spezifisch und erreichbar sein.
@@ -85,7 +85,7 @@ Nutzer*innen müssen bei Fehleingaben klare, barrierefreie Rückmeldungen erhalt
 
 ---
 
-## POC 5 – Sichtbarer Fokuszustand
+## 5 – Sichtbarer Fokuszustand
 
 **Herausforderung und Lösung**  
 Gerade bei visuellen Einschränkungen ist ein klar sichtbarer Fokuszustand essenziell. Viele Frameworks entfernen standardmäßig die Fokusumrandung (`outline: none`). Ziel ist es, einen konsistenten und barrierefreien Fokusindikator zu gestalten, der auf allen Oberflächen gut erkennbar ist.
@@ -104,7 +104,7 @@ Gerade bei visuellen Einschränkungen ist ein klar sichtbarer Fokuszustand essen
 
 ---
 
-## POC 6 – Keine automatischen Aktionen bei Formulareingaben
+## 6 – Keine automatischen Aktionen bei Formulareingaben
 
 **Herausforderung und Lösung**  
 Formulareingaben (z. B. Lautstärke, Suchfelder) dürfen nicht automatisch zu Aktionen führen, ohne dass Nutzer*innen sie bewusst bestätigen. Automatische Änderungen können bei assistiver Bedienung zu Kontrollverlust führen.
@@ -123,7 +123,7 @@ Formulareingaben (z. B. Lautstärke, Suchfelder) dürfen nicht automatisch zu 
 
 ---
 
-## POC 7 – Webnutzung ohne Setup oder Zusatzgeräte
+## 7 – Webnutzung ohne Setup oder Zusatzgeräte
 
 **Herausforderung und Lösung**  
 Die Anwendung soll sofort im Browser funktionieren, ohne externe Geräte oder komplizierte Installationsprozesse. Ziel ist eine barrierearme Nutzung direkt über die Tastatur, ohne Konfigurationsaufwand.
