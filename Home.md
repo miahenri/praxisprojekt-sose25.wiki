@@ -1,55 +1,47 @@
-# 🎧 Willkommen im Wiki von **MILO**
+# Willkommen im Wiki des Projekts **MILO**
 
-**MILO** (*Music – Interaction – Low Barrier – Output*) ist ein barrierearmer Musikplayer, der speziell für Menschen mit motorischen Einschränkungen entwickelt wird. Das Projekt entsteht im Rahmen des Praxissemesters im Studiengang Medieninformatik und verfolgt das Ziel, Musik über einfache, vollständig tastaturbedienbare Webinterfaces zugänglich zu machen.
-
----
-
-## Inhaltsverzeichnis
-
-Hier findest du eine Übersicht aller wichtigen Seiten und Dokumente im Wiki:
-
-### Projektgrundlagen
-🧠 [Themenfindung](./Themenfindung)  
-  *Erste Ideensammlung, kreative Ansätze und Auswahlprozess*
-
-🎯 [Zielbild](./Zielbild)  
-  *Konkretisierung der Projektziele und Anforderungen*
-
-📄 [Exposé](./Exposé)  
-  *Ausführliche Projektbeschreibung inkl. Kontext, Aufgabenstellung und Motivation*
-
-📊 [Marktanalyse](./Marktanalyse)  
-  *Analyse existierender Lösungen im Bereich barrierefreier Musikplayer*
+**MILO** ist ein minimalistischer, barrierearmer Musikplayer für das Web – entwickelt speziell für Menschen mit motorischen Einschränkungen. Ziel ist es, Musik ohne Maus, mit vollständiger Tastatursteuerung und reduzierter Oberfläche zugänglich zu machen. Dieses Wiki dokumentiert den Projektverlauf, Konzepte, Entscheidungen und Entwicklungen.
 
 ---
 
-### Dokumentation & Entwicklung
+## 📌 Inhaltsverzeichnis
 
-📝 [Weekly Dokumentation](./Weekly-Documentation)  
-  *Wöchentliche Fortschritte, Entscheidungen und Reflexionen*
+### Grundlagen & Konzept
+- [Thema & Namensvorschläge](./Thema-Namensvorschläge)  
+  *Arbeitstitel, Projektidee und Brandingansätze*
+- [Themenfindung](./Themenfindung)  
+  *Frühphase der Ideensammlung und Auswahl*
+- [Zielbild](./Zielbild)  
+  *Projektziele, Vision und Gestaltungsprinzipien*
+- [Exposé](./Exposé)  
+  *Kontext, Aufgabenstellung, Motivation und geplantes Vorgehen*
 
-📚 [Commit Guidelines](./Commit-Guidelines)  
-  *Gestaltungsprinzipien und Richtlinien zur barrierefreien UI*
+### Anforderungen & Analyse
+- [Anforderungen](./Anforderungen)  
+  *Funktionale und nicht-funktionale Systemanforderungen, WCAG-Bezug*
+- [Marktanalyse](./Marktanalyse)  
+  *Bestehende Lösungen im Vergleich zu SENTO*
+- [Stakeholderanalyse](./Stakeholderanalyse)  
+  *Zentrale Interessensgruppen und ihre Anforderungen*
+- [Personas](./Personas)  
+  *Repräsentative Nutzerprofile zur Zielgruppenmodellierung*
+
+### Technische Umsetzung
+- [Proof of Concepts](./Proof-of-Concepts)  
+  *Machbarkeitsnachweise für zentrale Systemfunktionen*
+
+### Dokumentation
+- [Weekly Documentation](./Weekly-Documentation)  
+  *Wöchentliche Fortschritte, Reflexionen und Statusberichte*
 
 ---
 
-## Nächste Schritte
-
-Weitere geplante Seiten:
-- Architekturentscheidungen (ARDs)
-- User Flow & Personas
-- Technologiestack
-- Testing & Evaluation
-- Projektdokumentation / Abschlussbericht
+## 🔄 Nächste Schritte (Platzhalter für geplante Seiten)
+- Architekturentscheidungen (ARDs)  
+- User Flow & Mockups  
+- Testing & Evaluation  
+- Projektdokumentation & Abschlussbericht  
 
 ---
 
-## Projektstatus
-
-> Stand: **Mai 2025**  
-> Letztes Update: 13. Mai 2025
-
----
-
-*Dieses Wiki dient zur strukturierten Begleitung und Dokumentation des Projekts MILO. Rückfragen oder Feedback gerne an den Projektbetreuer oder direkt im Repository.*
-
+> Letztes Update: 22. Mai 2025  
