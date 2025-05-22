@@ -63,6 +63,8 @@ Die Tastaturnavigation muss logisch und vorhersehbar sein, um Nutzer*innen Orien
 - Fokus springt unlogisch oder verlässt den sichtbaren Bereich.  
 - Wichtige Bedienelemente sind nicht fokussierbar.
 
+**Quelle** https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html
+
 ---
 
 ## 4 – Fehlerbehandlung in Formularen
@@ -83,6 +85,8 @@ Nutzer*innen müssen bei Fehleingaben klare, barrierefreie Rückmeldungen erhalt
 - Fehler werden nicht erkannt oder unklar beschrieben.  
 - Screenreader erhalten keine Information zum Fehler.
 
+**Quelle** https://www.w3.org/WAI/WCAG22/Understanding/input-assistance.html
+
 ---
 
 ## 5 – Sichtbarer Fokuszustand
@@ -101,6 +105,8 @@ Gerade bei visuellen Einschränkungen ist ein klar sichtbarer Fokuszustand essen
 **Fehlerkriterien**  
 - Fokus ist nicht sichtbar oder verschwindet bei bestimmten Elementen.  
 - Der Fokusindikator ist zu dezent und auf manchen Hintergründen nicht unterscheidbar.
+
+**Quelle** https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html
 
 ---
 
