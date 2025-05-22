@@ -1,6 +1,6 @@
 ## Problemfeld & Kontext
 
-Digitale Musikplattformen wie Spotify, YouTube Music oder Apple Music sind heute allgegenwärtig und bieten umfangreiche Funktionen zur Musikwiedergabe. Dennoch zeigen sich bei der Bedienung durch Nutzer*innen mit **motorischen Einschränkungen** erhebliche Barrieren: Viele zentrale Funktionen sind nur schwer oder gar nicht ohne Mausbedienung zugänglich. Gerade bei feinmotorischen Einschränkungen, Lähmungen oder Krankheiten wie Parkinson oder ALS ist das ein gravierendes Hindernis für digitale Teilhabe.
+Digitale Musikplattformen wie Spotify, YouTube Music oder Apple Music sind heute allgegenwärtig und bieten umfangreiche Funktionen zur Musikwiedergabe. Dennoch sind die genannten Plattformen nicht barrierefrei gestaltet, sodass Menschen mit motorischen Einschränkungen Schwierigkeiten haben ihre Musik abzuspielen. Gerade bei feinmotorischen Einschränkungen, Lähmungen oder Krankheiten wie Parkinson oder ALS[^1] ist das ein gravierendes Hindernis für digitale Teilhabe.
 
 Zwar existieren allgemeine Barrierefreiheitsrichtlinien (z. B. **WCAG 2.1**, **EN 301 549**), doch werden diese in vielen modernen Musikinterfaces nur unzureichend berücksichtigt – vor allem bei der Tastaturnavigation und der Größe von interaktiven Elementen. Die Notwendigkeit barrierearmer Alternativen wächst zudem angesichts des demografischen Wandels und zunehmender digitaler Nutzung auch im höheren Alter.
 
@@ -73,6 +73,9 @@ Am Ende soll eine funktionsfähige, barrierearme Webanwendung vorliegen, die:
 Die Anwendung soll als statische Website nutzbar sein, kann aber optional zur Progressive Web App erweitert werden.  
 Das Projekt wird durch eine schriftliche Ausarbeitung und Projektdokumentation begleitet und evaluiert.
 
+## Fußnoten
+[^1]: Amyotrophe Lateralsklerose - ALS ist eine fortschreitende, bisher unheilbare Erkrankung des motorischen Nervensystems, bei der Nervenzellen im Gehirn und Rückenmark ihre Funktion verlieren, die für die Steuerung der Muskulatur verantwortlich sind. Typische Symptome sind langsam fortschreitende Muskelschwäche, Lähmung und Steifigkeit der Arme und Beine, des Rumpfes, der Zunge, des Schlundes und Kehlkopfes. 
+(Quelle: Prof. Dr. Thomas Meyer. (2022). Was ist ALS?. https://als-charite.de/wp-content/uploads/2019/01/WAS-IST-ALS.pdf)
 
 ## Literatur
 
