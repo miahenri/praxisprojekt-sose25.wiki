@@ -1,13 +1,21 @@
-## 14.05.25
-- Marktanalyse
+## KW 21 (19.05.25 – 25.05.25)
+- Artefakte ins Repo
+- Erster Entwurf POCs
 
-## 07.05.25
+## KW 20 (12.05.25 – 18.05.25)
+- Marktanalyse
+- Personas
+- Stakeholderanalyse
+- Anforderungen
+- Thema (Titel) Vorschläge
+
+## KW 19 (05.05.25 – 11.05.25)
 - Thema + Forschungsfrage geschärft/festgelegt
 - Zielbild erarbeitet
 - Meilensteinplan + Issues geordnet
 
-## 30.04.25
+## KW 18 (28.04.25 – 04.05.25)
 - Themenvorschläge ausgearbeitet
-- Concept Maps 
+- Concept Maps
 - Mögliche Forschungsfragen
 - Repo erstellen (inkl. Kanban Board, erste Issues...)
