@@ -1,3 +1,6 @@
+## KW 22 (26.05.25 - 01.06.25)
+- ADRs
+
 ## KW 21 (19.05.25 – 25.05.25)
 - Artefakte ins Repo
 - Erster Entwurf POCs
