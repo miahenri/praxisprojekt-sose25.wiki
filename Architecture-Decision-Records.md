@@ -91,3 +91,48 @@ Für die Speicherung wird **`localStorage`** verwendet, um Einstellungen wie Lau
 - Keine Synchronisation zwischen Geräten  
 - Schnell und für die Anforderungen ausreichend
 
+
+## Technologie Stack
+Auf Basis der 4 Architecture Decision Records ergibt sich folgender Technologie Stack.
+
+# Frontend
+- **HTML5 (semantisch)**  
+  Für eine klare, screenreaderfreundliche Struktur und native Elemente (z. B. `<button>`, `<audio>`)
+
+- **CSS3**  
+  Eigenes responsives Stylesheet mit Fokus auf Lesbarkeit, Kontrast & reduziertes Design  
+  → Barrierearme Farbwahl, klare visuelle Hierarchie
+
+- **JavaScript (Vanilla JS)**  
+  Keine Frameworks – maximale Kontrolle über DOM, Tastatursteuerung und Zustände  
+  Modular organisiert (ES6-Module)
+
+- **`<audio>`-Element mit eigener Steuerlogik**  
+  Für die Medienwiedergabe inkl. Statushandling (play, pause, ended, error)
+
+## Barrierefreiheit & Usability
+
+- **WCAG 2.1-konformes UI-Design**  
+  Fokusführung, Tastaturnavigation, Fokus-Styles, ausreichend große Interaktionsflächen
+
+- **Zentrale Tastatursteuerung**  
+  Globales Event-Handling-Modul zur Steuerung (Shortcuts, Navigationslogik)
+
+## Persistenz / Datenhaltung
+
+- **localStorage (Web Storage API)**  
+  Speicherung von Nutzerpräferenzen (z. B. letzte Wiedergabe, Lautstärke, A11Y-Optionen)
+
+## Tooling (optional, aber empfohlen)
+
+- **Prettier (+ ESLint)**  
+  Für einheitlichen, wartbaren Code
+
+- **Lighthouse / WCAG-Checker**  
+  Zur automatisierten Prüfung von Barrierefreiheits-Kriterien
+
+- **Git + GitHub**  
+  Versionskontrolle, ADR-Verwaltung, Dokumentation (Wiki)
+
+
+
