@@ -95,7 +95,7 @@ Für die Speicherung wird **`localStorage`** verwendet, um Einstellungen wie Lau
 ## Technologie Stack
 Auf Basis der 4 Architecture Decision Records ergibt sich folgender Technologie Stack.
 
-# Frontend
+### Frontend
 - **HTML5 (semantisch)**  
   Für eine klare, screenreaderfreundliche Struktur und native Elemente (z. B. `<button>`, `<audio>`)
 
@@ -110,7 +110,7 @@ Auf Basis der 4 Architecture Decision Records ergibt sich folgender Technologie 
 - **`<audio>`-Element mit eigener Steuerlogik**  
   Für die Medienwiedergabe inkl. Statushandling (play, pause, ended, error)
 
-## Barrierefreiheit & Usability
+### Barrierefreiheit & Usability
 
 - **WCAG 2.1-konformes UI-Design**  
   Fokusführung, Tastaturnavigation, Fokus-Styles, ausreichend große Interaktionsflächen
@@ -123,7 +123,7 @@ Auf Basis der 4 Architecture Decision Records ergibt sich folgender Technologie 
 - **localStorage (Web Storage API)**  
   Speicherung von Nutzerpräferenzen (z. B. letzte Wiedergabe, Lautstärke, A11Y-Optionen)
 
-## Tooling (optional, aber empfohlen)
+### Tooling (optional, aber empfohlen)
 
 - **Prettier (+ ESLint)**  
   Für einheitlichen, wartbaren Code
