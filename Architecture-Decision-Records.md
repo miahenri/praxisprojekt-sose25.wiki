@@ -35,6 +35,7 @@ Die Anwendung verwendet das native HTML5-`<audio>`-Element mit einer **selbst en
 - `<audio>` bietet plattformübergreifend konsistente Grundfunktionen  
 - Fokus liegt auf Zugänglichkeit, nicht auf komplexer UI oder DSP  
 - Eigener Wrapper ermöglicht die Anbindung von Tastatur-Events, Statusanzeigen (playing, paused, ended) und Fehlerbehandlung
+- mithilfe von JavaScript-Logik kann einfache "Playlist"/Warteschlange implementiert werden
 
 **Alternativen:**  
 - Verwendung einer externen Audioplayer-Library (z. B. Howler.js)  
@@ -60,6 +61,7 @@ Es wird ein **zentral gesteuertes Tastatur-Handling-Modul** implementiert, das g
 
 **Alternativen:**  
 - Verteilte Event-Listener pro Komponente (hohes Fehlerpotenzial, inkonsistentes Verhalten)
+- externe Accessibility/Keyboard Frameworks (z.B. react-aria, headlessui) (Möglicher Overhead, eingeschränkte Kontrolle bei individuellen Anforderungen)
 
 **Konsequenzen:**  
 - Klare Trennung von UI und Steuerlogik  
