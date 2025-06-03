@@ -118,7 +118,7 @@ Auf Basis der 4 Architecture Decision Records ergibt sich folgender Technologie 
 - **Zentrale Tastatursteuerung**  
   Globales Event-Handling-Modul zur Steuerung (Shortcuts, Navigationslogik)
 
-## Persistenz / Datenhaltung
+### Persistenz / Datenhaltung
 
 - **localStorage (Web Storage API)**  
   Speicherung von Nutzerpräferenzen (z. B. letzte Wiedergabe, Lautstärke, A11Y-Optionen)
