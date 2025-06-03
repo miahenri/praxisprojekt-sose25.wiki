@@ -80,6 +80,7 @@ Für die Speicherung wird **`localStorage`** verwendet, um Einstellungen wie Lau
 - Einfache Implementierung, keine komplexen DB-Strukturen nötig  
 - Daten bleiben im Browser, keine Serveranbindung erforderlich  
 - Unterstützt schnelle und offlinefähige Nutzung der Anwendung
+- Ideal für kleine Datenmengen (z.B. zuletzt genutzte Audiodateien)
 
 **Alternativen:**  
 - `IndexedDB` (komplexer, aber leistungsfähiger bei großen Datenmengen)  
