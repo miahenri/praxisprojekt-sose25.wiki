@@ -18,30 +18,33 @@
 
 ### Anforderungen & Analyse
 - [Anforderungen](./Anforderungen)  
-  *Funktionale und nicht-funktionale Systemanforderungen, WCAG-Bezug*
+  *Funktionale und nicht-funktionale Systemanforderungen mit WCAG-Bezug*
 - [Marktanalyse](./Marktanalyse)  
-  *Bestehende Lösungen im Vergleich zu SENTO*
+  *Bestehende Lösungen im Vergleich zu MILO*
 - [Stakeholderanalyse](./Stakeholderanalyse)  
   *Zentrale Interessensgruppen und ihre Anforderungen*
 - [Personas](./Personas)  
   *Repräsentative Nutzerprofile zur Zielgruppenmodellierung*
 
 ### Technische Umsetzung
-- [Proof of Concepts](./Proof-of-Concepts)  
+- [Architecture Decision Records (ADRs)](./Architecture-Decision-Records)  
+  *Architekturentscheidungen für zentrale technische Aspekte*
+- [Proof of Concepts (POCs)](./Proof-of-Concepts)  
   *Machbarkeitsnachweise für zentrale Systemfunktionen*
 
-### Dokumentation
+### Projektmanagement & Doku
 - [Weekly Documentation](./Weekly-Documentation)  
   *Wöchentliche Fortschritte, Reflexionen und Statusberichte*
+- [Commit Guidelines](./Commit-Guidelines)  
+  *Standards für Versionsverwaltung und Commit-Nachrichten*
 
 ---
 
 ## 🔄 Nächste Schritte (Platzhalter für geplante Seiten)
-- Architekturentscheidungen (ARDs)  
 - User Flow & Mockups  
 - Testing & Evaluation  
 - Projektdokumentation & Abschlussbericht  
 
 ---
 
-> Letztes Update: 22. Mai 2025  
+> Letztes Update: 03. Juni 2025
