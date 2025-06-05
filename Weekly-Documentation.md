@@ -1,5 +1,7 @@
 ## KW 22 (02.06.25 - 08.06.25)
 - Low-Fidelity-Prototyp
+- ADRs
+- Literaturrecherche
 
 ## KW 22 (26.05.25 - 01.06.25)
 - ADRs
