@@ -1,5 +1,10 @@
+## KW 23 (09.06.25 - 15.06.25)
+- Literaturrecherche
+- Design 
+- Überarbeitung User Flows
+
 ## KW 22 (02.06.25 - 08.06.25)
-- Low-Fidelity-Prototyp
+- Low-Fidelity-Prototyp (erster Entwurf)
 - ADRs
 - Literaturrecherche
 
