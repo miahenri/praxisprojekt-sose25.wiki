@@ -1,3 +1,14 @@
+## Definition Anforderung
+Eine Anforderung (Requirement) ist nach **IEEE 610.12-1990** definiert als:
+(1) Eine Bedingung oder Fähigkeit, die von einer Person zur **Lösung eines Problems oder zur Erreichung eines Ziels benötigt** wird.
+(2) Eine Bedingung oder Fähigkeit, die eine Software erfüllen oder besitzen muss, um einen **Vertrag**, eine **Norm** oder ein anderes, **formell bestimmtes Dokument** zu erfüllen.
+(3) Eine **dokumentierte Darstellung einer Bedingung oder Fähigkeit** wie in (1) oder (2).
+
+**Anforderungen werden häufig unterschieden in:**
+- Funktionale Anforderungen
+- Organisationale Anforderungen
+- Qualitative (nicht-funktionale) Anforderungen
+
 ## Funktional 
 - Das System wird fähig sein, Musik abzuspielen. 
 - Das System wird fähig sein, Musik zu starten.
