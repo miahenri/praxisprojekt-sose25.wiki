@@ -1,4 +1,80 @@
-## 1 – Tastaturbasierte Wiedergabesteuerung
+# Aktuelle POCs
+
+## POC 1 – Fokussteuerung und logische Tastaturnavigation
+
+**Herausforderung und Lösung**  
+HTML bietet zwar standardmäßig eine Tab-Navigation, doch sobald individuelle UI-Komponenten wie modale Fenster, Slider oder strukturierte Player-Bereiche eingebaut werden, entstehen Fokusfallen und unlogische Navigationspfade. Um eine barrierefreie Bedienung sicherzustellen, muss die Tab-Reihenfolge manuell gesteuert, Fokuswechsel gezielt programmiert und ESC- bzw. Rücksprungrouten implementiert werden.
+
+**Was wird benötigt?**  
+- Verwendung von `tabindex`, `autofocus` und `focus()`-Methoden  
+- Sichtbare Fokusanzeige über CSS (`:focus-visible`)  
+- Logische DOM-Struktur zur natürlichen Tabreihenfolge  
+- `keydown`-Eventsteuerung für Escape-Funktionen (z. B. Schließen von Overlays)
+
+**Erfolgskriterien**  
+- Jede interaktive Komponente ist per Tab erreichbar und per Tab/Shift+Tab wieder verlassbar  
+- Fokusverlauf entspricht der visuellen und funktionalen Struktur  
+- Fokusindikator ist stets sichtbar und deutlich erkennbar  
+- Modale Komponenten (z. B. Dialoge) sind als Fokus-Falle korrekt implementiert
+
+**Fehlerkriterien**  
+- Fokus bleibt in einem Element „stecken“ oder springt unlogisch  
+- Fokus verlässt die Seite (z. B. ins Nichts)  
+- Wichtige Funktionen sind per Tastatur nicht erreichbar  
+- Der Fokus ist unsichtbar oder auf mobilen Geräten nicht nachvollziehbar
+
+---
+
+## POC 2 – Globale Tastatursteuerung (Shortcuts vs. Standardverhalten)
+
+**Herausforderung und Lösung**  
+Barrierefreie Tastaturbedienung erfordert die Steuerung zentraler Aktionen wie Play/Pause über einfache Tasteneingaben (z. B. Leertaste, Pfeiltasten). Diese Tasten haben jedoch teils Standardverhalten (z. B. Scrollen mit der Leertaste), was zu Konflikten führen kann. Die Herausforderung besteht darin, Tasteneingaben nur zielgerichtet und kontextabhängig abzufangen, ohne unerwünschte Nebeneffekte oder Einschränkungen zu erzeugen.
+
+**Was wird benötigt?**  
+- Globales `keydown`-Event auf `document` oder `window`  
+- `event.preventDefault()` gezielt anwenden  
+- Kontextprüfung (z. B. ist ein Eingabefeld aktiv?)  
+- Modularer Aufbau eines zentralen Key-Handler-Moduls
+
+**Erfolgskriterien**  
+- Tasten wie Leertaste oder Pfeiltasten lösen Funktionen nur aus, wenn kontextuell sinnvoll  
+- Seiten-Scrollen, Formulareingaben und andere Standardverhalten bleiben erhalten, wo nötig  
+- Tastatursteuerung funktioniert auf allen Seiten/Komponenten konsistent
+
+**Fehlerkriterien**  
+- Leertaste oder andere Keys blockieren gewünschte Standardverhalten ohne Kontext  
+- Ungewollte Interaktionen (z. B. Play/Pause springt im falschen Zustand an)  
+- Mehrfache Events bei gedrückter Taste (z. B. Wiederholung durch Key Repeat)
+
+---
+
+## POC 3 – Zustandsmanagement des Players
+
+**Herausforderung und Lösung**  
+Ein zugänglicher Musikplayer muss jederzeit zuverlässig anzeigen, in welchem Zustand er sich befindet (z. B. „Wiedergabe läuft“, „Fehler beim Laden“, „abgeschlossen“). Gerade bei rein tastaturbedienter Nutzung ist es essenziell, diese Zustände programmatisch zu verwalten und visuell sowie semantisch darzustellen. HTML-Audio-Elemente liefern viele Events, die sauber interpretiert und im Interface abgebildet werden müssen.
+
+**Was wird benötigt?**  
+- Event-Handling für `play`, `pause`, `ended`, `error`, `canplay`, `waiting`  
+- Eigener State-Manager (z. B. per JS-Objekt oder Reactive State)  
+- Visuelles Feedback (z. B. Play/Pause-Symbol, Fehlerhinweis)  
+- Optional: ARIA Live Regions zur sprachlichen Rückmeldung (z. B. für Screenreader)
+
+**Erfolgskriterien**  
+- Der aktuelle Zustand ist intern gespeichert und korrekt im UI dargestellt  
+- Fehlerzustände werden angezeigt (z. B. bei nicht ladbaren Audiodateien)  
+- Alle Zustände sind auch ohne Maus eindeutig bedienbar und nachvollziehbar  
+- Screenreader-Nutzer*innen erhalten akustisches Feedback bei Statuswechsel
+
+**Fehlerkriterien**  
+- Zustand ist uneindeutig oder bleibt im „Zwischenmodus“ hängen  
+- Play/Pause-Toggles verhalten sich inkonsistent oder aktualisieren das UI nicht korrekt  
+- Fehler (z. B. Datei nicht gefunden) bleiben ohne Feedback oder führen zu Blockaden
+
+---
+
+
+# Veraltete POCs
+### 1 – Tastaturbasierte Wiedergabesteuerung
 
 **Herausforderung und Lösung**  
 Viele Web-Musikplayer setzen auf Mausinteraktion, was für Nutzer*innen mit motorischen Einschränkungen eine erhebliche Barriere darstellt. Um vollständige Tastaturbedienbarkeit sicherzustellen, werden alle zentralen Funktionen (Play, Pause, Skip, Lautstärke) über `keydown`-Events realisiert. Die Funktionen dürfen dabei keine pfadabhängigen Eingaben erfordern, sondern müssen punktuell auslösbar sein (z. B. per Enter oder Leertaste).
@@ -22,7 +98,7 @@ https://www.w3.org/WAI/WCAG22/Understanding/keyboard
 
 ---
 
-## 2 – Fokusverlassen per Tastatur
+### 2 – Fokusverlassen per Tastatur
 
 **Herausforderung und Lösung**  
 Viele Anwendungen lassen Nutzer*innen in modalen Fenstern oder Komponenten „stecken“. Die Herausforderung besteht darin, dem Fokus immer eine erkennbare Fluchtmöglichkeit zu geben (z. B. über ESC oder logische Tabreihenfolge). Der Player muss gewährleisten, dass jedes UI-Element auch wieder verlassen werden kann.
@@ -45,7 +121,7 @@ https://www.w3.org/WAI/WCAG22/Understanding/no-keyboard-trap.html
 
 ---
 
-## 3 – Fokusführung und Tab-Reihenfolge
+### 3 – Fokusführung und Tab-Reihenfolge
 
 **Herausforderung und Lösung**  
 Die Tastaturnavigation muss logisch und vorhersehbar sein, um Nutzer*innen Orientierung zu geben. Durch konsistente `tabindex`-Werte und eine intuitive Reihenfolge kann die Bedienung effizient erfolgen, ohne Verwirrung oder Sprünge.
@@ -67,7 +143,7 @@ Die Tastaturnavigation muss logisch und vorhersehbar sein, um Nutzer*innen Orien
 
 ---
 
-## 4 – Fehlerbehandlung in Formularen
+### 4 – Fehlerbehandlung in Formularen
 
 **Herausforderung und Lösung**  
 Nutzer*innen müssen bei Fehleingaben klare, barrierefreie Rückmeldungen erhalten. Die Herausforderung besteht darin, sowohl visuelles als auch semantisches Feedback zu geben (Farben + Screenreader-Feedback). Fehlermeldungen müssen verständlich, spezifisch und erreichbar sein.
@@ -89,7 +165,7 @@ Nutzer*innen müssen bei Fehleingaben klare, barrierefreie Rückmeldungen erhalt
 
 ---
 
-## 5 – Sichtbarer Fokuszustand
+### 5 – Sichtbarer Fokuszustand
 
 **Herausforderung und Lösung**  
 Gerade bei visuellen Einschränkungen ist ein klar sichtbarer Fokuszustand essenziell. Viele Frameworks entfernen standardmäßig die Fokusumrandung (`outline: none`). Ziel ist es, einen konsistenten und barrierefreien Fokusindikator zu gestalten, der auf allen Oberflächen gut erkennbar ist.
@@ -110,7 +186,7 @@ Gerade bei visuellen Einschränkungen ist ein klar sichtbarer Fokuszustand essen
 
 ---
 
-## 6 – Keine automatischen Aktionen bei Formulareingaben
+### 6 – Keine automatischen Aktionen bei Formulareingaben
 
 **Herausforderung und Lösung**  
 Formulareingaben (z. B. Lautstärke, Suchfelder) dürfen nicht automatisch zu Aktionen führen, ohne dass Nutzer*innen sie bewusst bestätigen. Automatische Änderungen können bei assistiver Bedienung zu Kontrollverlust führen.
@@ -129,7 +205,7 @@ Formulareingaben (z. B. Lautstärke, Suchfelder) dürfen nicht automatisch zu 
 
 ---
 
-## 7 – Webnutzung ohne Setup oder Zusatzgeräte
+### 7 – Webnutzung ohne Setup oder Zusatzgeräte
 
 **Herausforderung und Lösung**  
 Die Anwendung soll sofort im Browser funktionieren, ohne externe Geräte oder komplizierte Installationsprozesse. Ziel ist eine barrierearme Nutzung direkt über die Tastatur, ohne Konfigurationsaufwand.
