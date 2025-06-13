@@ -1,0 +1,9 @@
+- [WCAG 2.2 Richtlinien](https://www.w3.org/TR/WCAG22/#contrast-minimum)
+- [UUAG 2.0](https://www.w3.org/TR/UAAG20/)
+- [ARIA 1.2](https://www.w3.org/TR/wai-aria-1.2/)
+- Weber, W., & Westbomke, J. (2008). Barrierefreies Webdesign. Kompendium Informationsdesign, 361-386.
+- Bazalka, C., Kostrhon, K., Mucha, A., & Urlesberger, L. (2023). Digitale Barrierefreiheit von Repositorien. Mitteilungen der Vereinigung Österreichischer Bibliothekarinnen und Bibliothekare, 76(1), 10-27.
+- Giorgashvili, T., & Voß-Nakkour, S. (2020). Nutzerzentrierter Ansatz zur Behebung von digitalen Barrieren. In DELFI 2020–Die 18. Fachtagung Bildungstechnologien der Gesellschaft für Informatik eV (pp. 169-180). Gesellschaft für Informatik eV.
+- Berger, A., Caspers, T., Croll, J., Hofmann, J., Kubicek, H., Peter, U., ... & Trump, T. (2010). Web 2.0/barrierefrei. Eine Studie zur Nutzung von Web, 2.
+- Probiesch, K. (2013). Barrierefreiheit im Web. RKW Kompetenzzentrum.
+- Kerkmann, F., & Lewandowski, D. (Eds.). (2015). barrierefreie informationssysteme: Zugänglichkeit für Menschen mit behinderung in theorie und Praxis (Vol. 6). Walter de Gruyter GmbH & Co KG.
