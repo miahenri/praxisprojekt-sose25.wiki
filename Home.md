@@ -4,7 +4,7 @@
 
 ---
 
-## 📌 Inhaltsverzeichnis
+## Inhaltsverzeichnis
 
 ### Grundlagen & Konzept
 - [Thema & Namensvorschläge](./Thema-Namensvorschläge)  
@@ -40,7 +40,7 @@
 
 ---
 
-## 🔄 Nächste Schritte (Platzhalter für geplante Seiten)
+## Nächste Schritte (Platzhalter für geplante Seiten)
 - User Flow & Mockups  
 - Testing & Evaluation  
 - Projektdokumentation & Abschlussbericht  
