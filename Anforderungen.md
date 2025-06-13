@@ -34,3 +34,7 @@ Eine Anforderung (Requirement) ist nach **IEEE 610.12-1990** definiert als: <br>
 - Das System sollte so gestaltet sein, dass der Tastaturfokus immer sichtbar ist. (AA)
 - Das System sollte so gestaltet sein, dass interaktive Bedienelemente mindestens 24x24 CSS Pixel groß sein müssen. (AA)
 - Das System sollte so gestaltet sein, dass die Einrichtung wenig Zeit (5 Minuten) in Anspruch nimmt und keine externen Geräte erfordert.
+
+
+## Literatur 
+- IEEE. (1990). IEEE Standard Glossary of Software Engineering Terminology. Institute of Electrical and Electronics Engineers. https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=159342
