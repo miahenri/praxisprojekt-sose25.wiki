@@ -7,3 +7,4 @@
 - Berger, A., Caspers, T., Croll, J., Hofmann, J., Kubicek, H., Peter, U., ... & Trump, T. (2010). Web 2.0/barrierefrei. Eine Studie zur Nutzung von Web, 2.
 - Probiesch, K. (2013). Barrierefreiheit im Web. RKW Kompetenzzentrum.
 - Kerkmann, F., & Lewandowski, D. (Eds.). (2015). barrierefreie informationssysteme: Zugänglichkeit für Menschen mit behinderung in theorie und Praxis (Vol. 6). Walter de Gruyter GmbH & Co KG.
+- Bundesministerium für Arbeit und Soziales. (2024). Behindertengleichstellungsgesetz (BGG) (3. Aufl., Kindle Edition). G. Recht.
