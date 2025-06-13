@@ -17,6 +17,8 @@ Eine Anforderung (Requirement) ist nach **IEEE 610.12-1990** definiert als: <br>
 - Das System wird fähig sein, einzelne Sonst zurück zu spulen.
 - Das System wird den Interpreten der Lieder/Podcasts anzeigen.
 - Das System wird ohne Anmeldung nutzbar sein.
+- Das System wird fähig sein, Musik von der lokalen Festplatte abzuspielen.
+- Das System wird fähig sein eine einfache Warteschlange für Songs/Podcasts zu erstellen.
 - Das System wird komplett ohne Maus bedienbar sein. (A)
 - Das System wird fähig sein, ein Element mit der Tastatur zu verlassen. (A)
 - Das System muss eine logische und vorhersehbare Fokusreihenfolge haben. (A)
