@@ -12,9 +12,11 @@ Eine Anforderung (Requirement) ist nach **IEEE 610.12-1990** definiert als: <br>
 ## Funktionale Anforderungen
 
 - MILO muss fähig sein, Musik abzuspielen.  
-- MILO muss fähig sein, Informationen zum aktuell laufenden Song einzusehen.  
+- MILO muss fähig sein, Informationen zum aktuell laufenden Song einzusehen.
+- MILO muss die aktuelle Wiedergabeposition/zustand verdeutlichen.   
 - MILO muss die Möglichkeit bieten, die Wiedergabe zu starten.  
-- MILO muss die Möglichkeit bieten, die Wiedergabe zu stoppen.  
+- MILO muss die Möglichkeit bieten, die Wiedergabe zu stoppen.
+- MILO muss die Möglichkeit bieten, die Lautstärke anzupassen. 
 - MILO muss die Möglichkeit bieten, einzelne Songs vorzuspulen.  
 - MILO muss die Möglichkeit bieten, einzelne Songs zurückzuspulen.  
 - MILO muss die Möglichkeit bieten, Musikdateien von der lokalen Festplatte auszuwählen.  
@@ -24,6 +26,7 @@ Eine Anforderung (Requirement) ist nach **IEEE 610.12-1990** definiert als: <br>
 - MILO muss die Fokusreihenfolge logisch und vorhersehbar darstellen.
 - MILO sollte die Möglichkeit bieten, sich ohne Anmeldung durch das System zu bewegen.  
 - MILO sollte die Möglichkeit bieten, eine einfache Warteschlange zu erstellen.  
+- MILO sollte die Möglichkeit bieten, die Warteschlange zu bearbeiten (Reihenfolge ändern, löschen).
 - MILO sollte bekannte Informationen nicht erneut abfragen.  
 - MILO sollte Fehler erkennen und eindeutig kommunizieren.
 
@@ -34,8 +37,10 @@ Eine Anforderung (Requirement) ist nach **IEEE 610.12-1990** definiert als: <br>
 - MILO muss fokussierte Elemente sichtbar darstellen und darf sie nicht durch andere Inhalte verdecken.  
 - MILO muss sicherstellen, dass Formulareingaben keine automatischen Aktionen auslösen.  
 - MILO muss den Tastaturfokus visuell deutlich hervorheben.  
+- MILO sollte nach einem Seitenneuladen den vorherigen Zustand wiederherstellen (sofern technisch möglich).
 - MILO sollte interaktive Bedienelemente mit einer Mindestgröße von 24x24 CSS-Pixeln darstellen.  
 - MILO sollte so gestaltet sein, dass eine erstmalige Nutzung ohne externe Geräte und innerhalb von fünf Minuten möglich ist.
+- MILO wird bei Screenreadern alle Bedienelemente korrekt und verständlich beschreiben.
 
 
 ## Literatur 
