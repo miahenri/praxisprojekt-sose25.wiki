@@ -40,3 +40,4 @@ Eine Anforderung (Requirement) ist nach **IEEE 610.12-1990** definiert als: <br>
 
 ## Literatur 
 - IEEE. (1990). IEEE Standard Glossary of Software Engineering Terminology. Institute of Electrical and Electronics Engineers. https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=159342
+- Rupp, C. (2014). Requirements-Engineering und -Management: Aus der Praxis von klassisch bis agil (1. Aufl.). Hanser.
