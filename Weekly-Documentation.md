@@ -1,9 +1,12 @@
+## KW 24 (16.06.25 - 22.06.25)
+- Literaturrecherche
+- Überarbeitung Anforderungen
+- Design
+
 ## KW 23 (09.06.25 - 15.06.25)
 - Literaturrecherche
-- Design 
 - Überarbeitung User Flows
 - Überarbeitung POCs
-- Überarbeitung Anforderungen
 
 ## KW 22 (02.06.25 - 08.06.25)
 - Low-Fidelity-Prototyp (erster Entwurf)
