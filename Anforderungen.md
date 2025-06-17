@@ -39,7 +39,7 @@ Eine Anforderung (Requirement) ist nach **IEEE 610.12-1990** definiert als: <br>
 - MILO muss fokussierte Elemente sichtbar darstellen und darf sie nicht durch andere Inhalte verdecken.  
 - MILO muss sicherstellen, dass Formulareingaben keine automatischen Aktionen auslösen.  
 - MILO muss den Tastaturfokus visuell deutlich hervorheben.  
-- MILO muss für alle interaktiven Elemente semantisch korrekte HTML-Tags verwenden (z. B. <button> statt <div>).
+- MILO muss für alle interaktiven Elemente semantisch korrekte HTML-Tags verwenden (z. B. button statt div).
 - MILO sollte nach einem Seitenneuladen den vorherigen Zustand wiederherstellen (sofern technisch möglich).
 - MILO sollte interaktive Bedienelemente mit einer Mindestgröße von 24x24 CSS-Pixeln darstellen.  
 - MILO sollte so gestaltet sein, dass eine erstmalige Nutzung ohne externe Geräte und innerhalb von fünf Minuten möglich ist.
