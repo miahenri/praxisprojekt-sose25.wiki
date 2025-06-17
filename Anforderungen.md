@@ -36,31 +36,29 @@ Eine Anforderung (Requirement) ist nach **IEEE 610.12-1990** definiert als: <br>
 
 ## Nicht-funktionale Anforderungen
 
-## Nicht-funktionale Anforderungen (mit Prüfwerten)
-
 - **MILO MUSS fokussierte Elemente sichtbar darstellen und darf sie nicht durch andere Inhalte verdecken.**  
-  *Prüfwert:* Der sichtbare Fokusrahmen muss bei einer Bildschirmauflösung von mindestens 1280×800 px in allen Navigationszuständen vollständig sichtbar bleiben.
+  Der sichtbare Fokusrahmen muss bei einer Bildschirmauflösung von mindestens 1280×800 px in allen Navigationszuständen vollständig sichtbar bleiben.
 
 - **MILO MUSS sicherstellen, dass Formulareingaben keine automatischen Aktionen auslösen.**  
-  *Prüfwert:* Keine Eingabe (z. B. Tastendruck, Auswahl, Fokuswechsel) darf automatisch einen Seitenwechsel, eine Wiedergabe oder eine sonstige Aktion auslösen – es sei denn, dies wurde vorher explizit durch die Nutzer*in bestätigt.
+  Keine Eingabe (z. B. Tastendruck, Auswahl, Fokuswechsel) darf automatisch einen Seitenwechsel, eine Wiedergabe oder eine sonstige Aktion auslösen – es sei denn, dies wurde vorher explizit durch die Nutzer*in bestätigt.
 
 - **MILO MUSS den Tastaturfokus visuell deutlich hervorheben.**  
-  *Prüfwert:* Der Fokusindikator muss sich visuell vom Hintergrund abheben (z. B. Kontrast ≥ 3:1), mindestens 2px breit sein und bei jedem fokussierbaren Element klar sichtbar sein.
+  Der Fokusindikator muss sich visuell vom Hintergrund abheben (z. B. Kontrast ≥ 3:1), mindestens 2px breit sein und bei jedem fokussierbaren Element klar sichtbar sein.
 
 - **MILO MUSS für alle interaktiven Elemente semantisch korrekte HTML-Tags verwenden (z. B. `<button>` statt `<div>`).**  
-  *Prüfwert:* 100 % aller interaktiven Bedienelemente im Code verwenden semantisch richtige HTML-Rollen – überprüfbar durch WCAG-Validator (z. B. WAVE oder axe DevTools).
+  100 % aller interaktiven Bedienelemente im Code verwenden semantisch richtige HTML-Rollen – überprüfbar durch WCAG-Validator (z. B. WAVE oder axe DevTools).
 
 - **MILO SOLLTE nach einem Seitenneuladen den vorherigen Zustand wiederherstellen (sofern technisch möglich).**  
-  *Prüfwert:* Nach einem `Page Reload` wird der zuletzt abgespielte Track inkl. Position in mindestens 80 % der Fälle korrekt wiederhergestellt (getestet mit 5 verschiedenen Beispieldateien).
+  Nach einem `Page Reload` wird der zuletzt abgespielte Track inkl. Position in mindestens 80 % der Fälle korrekt wiederhergestellt (getestet mit 5 verschiedenen Beispieldateien).
 
 - **MILO SOLLTE interaktive Bedienelemente mit einer Mindestgröße von 24×24 CSS-Pixeln darstellen.**  
-  *Prüfwert:* Alle Buttons und klickbaren Elemente müssen im Browser mindestens 24×24 px groß sein (gemessen mit DevTools).
+  Alle Buttons und klickbaren Elemente müssen im Browser mindestens 24×24 px groß sein (gemessen mit DevTools).
 
 - **MILO SOLLTE so gestaltet sein, dass eine erstmalige Nutzung ohne externe Geräte und innerhalb von fünf Minuten möglich ist.**  
-  *Prüfwert:* In einem Usability-Test mit 3 Testpersonen mit motorischer Einschränkung darf keine Einrichtung länger als 5 Minuten dauern.
+  In einem Usability-Test mit 3 Testpersonen mit motorischer Einschränkung darf keine Einrichtung länger als 5 Minuten dauern.
 
 - **MILO WIRD bei Screenreadern alle Bedienelemente korrekt und verständlich beschreiben.**  
-  *Prüfwert:* In Screenreader-Tests mit NVDA und VoiceOver sind alle interaktiven Elemente mit Name, Rolle und Status korrekt auslesbar.
+  In Screenreader-Tests mit NVDA und VoiceOver sind alle interaktiven Elemente mit Name, Rolle und Status korrekt auslesbar.
 
 
 
