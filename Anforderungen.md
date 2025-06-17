@@ -9,31 +9,33 @@ Eine Anforderung (Requirement) ist nach **IEEE 610.12-1990** definiert als: <br>
 - Organisationale Anforderungen
 - Qualitative (nicht-funktionale) Anforderungen
 
-## Funktional 
-- Das System wird fähig sein, Musik abzuspielen. 
-- Das System wird fähig sein, Musik zu starten.
-- Das System wird fähig sein, Musik zu stoppen. 
-- Das System wird fähig sein, einzelne Songs vor zu spulen.
-- Das System wird fähig sein, einzelne Sonst zurück zu spulen.
-- Das System wird den Interpreten der Lieder/Podcasts anzeigen.
-- Das System wird ohne Anmeldung nutzbar sein.
-- Das System wird fähig sein, Musik von der lokalen Festplatte abzuspielen.
-- Das System wird fähig sein eine einfache Warteschlange für Songs/Podcasts zu erstellen.
-- Das System wird komplett ohne Maus bedienbar sein. (A)
-- Das System wird fähig sein, ein Element mit der Tastatur zu verlassen. (A)
-- Das System muss eine logische und vorhersehbare Fokusreihenfolge haben. (A)
-- Das System muss die Möglichkeit bieten, Funktionen die Ziehbewegungen erfordern (z.B. Drag and Drop), auch auf eine andere Weise ausführbar zu machen. (AA)
-- Das System sollte fähig sein, nähere Infos über den laufenden Song anzuzeigen.
-- Das System sollte Fehler eindeutig erkennen und benennen. (A)
-- Das System sollte nicht nach bereits eingegebenen Informationen fragen. (A)
+## Funktionale Anforderungen
 
+- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, Musik abzuspielen.  
+- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, die Wiedergabe zu starten.  
+- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, die Wiedergabe zu stoppen.  
+- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, einzelne Songs vorzuspulen.  
+- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, einzelne Songs zurückzuspulen.  
+- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, Musikdateien von der lokalen Festplatte auszuwählen.  
+- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, interaktive Elemente per Tastatur zu verlassen.  
+- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, sich ohne Anmeldung durch das System zu bewegen.  
+- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, eine einfache Warteschlange zu erstellen.  
+- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, Informationen zum aktuell laufenden Song einzusehen.  
+- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, Drag-and-Drop-Funktionen alternativ ohne Maus auszuführen.  
+- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, bekannte Informationen nicht erneut eingeben zu müssen.
+- MILO MUSS den Interpreten des laufenden Songs anzeigen.  
+- MILO MUSS die Fokusreihenfolge logisch und vorhersehbar darstellen.  
+- MILO MUSS Fehler erkennen und eindeutig kommunizieren.
 
-## Nicht-funktional
-- Das System muss so gestaltet sein, dass fokussierte Elemente nicht vollständig durch andere Inhalte verdeckt werden. (AA)
-- Das System muss so gestaltet sein, dass Formulareingaben keine automatischen Aktionen auslösen. (A)
-- Das System sollte so gestaltet sein, dass der Tastaturfokus immer sichtbar ist. (AA)
-- Das System sollte so gestaltet sein, dass interaktive Bedienelemente mindestens 24x24 CSS Pixel groß sein müssen. (AA)
-- Das System sollte so gestaltet sein, dass die Einrichtung wenig Zeit (5 Minuten) in Anspruch nimmt und keine externen Geräte erfordert.
+---
+
+## Nicht-funktionale Anforderungen
+
+- MILO MUSS fokussierte Elemente sichtbar darstellen und darf sie nicht durch andere Inhalte verdecken.  
+- MILO MUSS sicherstellen, dass Formulareingaben keine automatischen Aktionen auslösen.  
+- MILO SOLLTE den Tastaturfokus visuell deutlich hervorheben.  
+- MILO SOLLTE interaktive Bedienelemente mit einer Mindestgröße von 24x24 CSS-Pixeln darstellen.  
+- MILO SOLLTE so gestaltet sein, dass eine erstmalige Nutzung ohne externe Geräte und innerhalb von fünf Minuten möglich ist.
 
 
 ## Literatur 
