@@ -11,31 +11,31 @@ Eine Anforderung (Requirement) ist nach **IEEE 610.12-1990** definiert als: <br>
 
 ## Funktionale Anforderungen
 
-- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, Musik abzuspielen.  
-- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, die Wiedergabe zu starten.  
-- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, die Wiedergabe zu stoppen.  
-- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, einzelne Songs vorzuspulen.  
-- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, einzelne Songs zurückzuspulen.  
-- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, Musikdateien von der lokalen Festplatte auszuwählen.  
-- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, interaktive Elemente per Tastatur zu verlassen.  
-- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, sich ohne Anmeldung durch das System zu bewegen.  
-- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, eine einfache Warteschlange zu erstellen.  
-- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, Informationen zum aktuell laufenden Song einzusehen.  
-- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, Drag-and-Drop-Funktionen alternativ ohne Maus auszuführen.  
-- MILO MUSS Nutzer*innen DIE MÖGLICHKEIT BIETEN, bekannte Informationen nicht erneut eingeben zu müssen.
-- MILO MUSS den Interpreten des laufenden Songs anzeigen.  
-- MILO MUSS die Fokusreihenfolge logisch und vorhersehbar darstellen.  
-- MILO MUSS Fehler erkennen und eindeutig kommunizieren.
+- MILO muss fähig sein, Musik abzuspielen.  
+- MILO muss fähig sein, Informationen zum aktuell laufenden Song einzusehen.  
+- MILO muss die Möglichkeit bieten, die Wiedergabe zu starten.  
+- MILO muss die Möglichkeit bieten, die Wiedergabe zu stoppen.  
+- MILO muss die Möglichkeit bieten, einzelne Songs vorzuspulen.  
+- MILO muss die Möglichkeit bieten, einzelne Songs zurückzuspulen.  
+- MILO muss die Möglichkeit bieten, Musikdateien von der lokalen Festplatte auszuwählen.  
+- MILO muss die Möglichkeit bieten, interaktive Elemente per Tastatur zu verlassen.  
+- MILO muss die Möglichkeit bieten, Drag-and-Drop-Funktionen alternativ ohne Maus auszuführen.  
+- MILO muss den Interpreten des laufenden Songs anzeigen.  
+- MILO muss die Fokusreihenfolge logisch und vorhersehbar darstellen.
+- MILO sollte die Möglichkeit bieten, sich ohne Anmeldung durch das System zu bewegen.  
+- MILO sollte die Möglichkeit bieten, eine einfache Warteschlange zu erstellen.  
+- MILO sollte bekannte Informationen nicht erneut abfragen.  
+- MILO sollte Fehler erkennen und eindeutig kommunizieren.
 
 ---
 
 ## Nicht-funktionale Anforderungen
 
-- MILO MUSS fokussierte Elemente sichtbar darstellen und darf sie nicht durch andere Inhalte verdecken.  
-- MILO MUSS sicherstellen, dass Formulareingaben keine automatischen Aktionen auslösen.  
-- MILO SOLLTE den Tastaturfokus visuell deutlich hervorheben.  
-- MILO SOLLTE interaktive Bedienelemente mit einer Mindestgröße von 24x24 CSS-Pixeln darstellen.  
-- MILO SOLLTE so gestaltet sein, dass eine erstmalige Nutzung ohne externe Geräte und innerhalb von fünf Minuten möglich ist.
+- MILO muss fokussierte Elemente sichtbar darstellen und darf sie nicht durch andere Inhalte verdecken.  
+- MILO muss sicherstellen, dass Formulareingaben keine automatischen Aktionen auslösen.  
+- MILO muss den Tastaturfokus visuell deutlich hervorheben.  
+- MILO sollte interaktive Bedienelemente mit einer Mindestgröße von 24x24 CSS-Pixeln darstellen.  
+- MILO sollte so gestaltet sein, dass eine erstmalige Nutzung ohne externe Geräte und innerhalb von fünf Minuten möglich ist.
 
 
 ## Literatur 
