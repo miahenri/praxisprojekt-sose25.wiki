@@ -8,3 +8,6 @@
 - Probiesch, K. (2013). Barrierefreiheit im Web. RKW Kompetenzzentrum.
 - Kerkmann, F., & Lewandowski, D. (Eds.). (2015). barrierefreie informationssysteme: Zugänglichkeit für Menschen mit behinderung in theorie und Praxis (Vol. 6). Walter de Gruyter GmbH & Co KG.
 - Bundesministerium für Arbeit und Soziales. (2024). Behindertengleichstellungsgesetz (BGG) (3. Aufl., Kindle Edition). G. Recht.
+- Pusch, F. B. (2023). Gestalterische und technische Ansprüche an Web-Seiten im Einklang mit Barrierefreiheit (Doctoral dissertation, Technische Hochschule Ingolstadt).
+- Schaal, T. (2012). Eine Untersuchung zur Erfassung des Kenntnisstandes zur Barrierefreiheit im Internet bei Webdesignern. HeilberufeSCIENCE, 3(1), 50-52.
+- Meron, M. (2009). Barrierefreiheit im World Wide Web: Analysen zu Bedarf und Umsetzbarkeit. diplom. de.
