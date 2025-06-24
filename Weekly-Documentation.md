@@ -1,3 +1,7 @@
+## KW 25 (23.06.25 - 29.06.25)
+- Design
+- Literatur Recherche
+
 ## KW 24 (16.06.25 - 22.06.25)
 - Literaturrecherche
 - Überarbeitung Anforderungen
@@ -12,6 +16,7 @@
 - Low-Fidelity-Prototyp (erster Entwurf)
 - ADRs
 - Literaturrecherche
+- Research Diary 1
 
 ## KW 22 (26.05.25 - 01.06.25)
 - ADRs
