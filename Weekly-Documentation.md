@@ -1,4 +1,9 @@
 ## KW 25 (23.06.25 - 29.06.25)
+- Ordnerstruktur 
+- Styleguide
+- Literatur Recherche
+
+## KW 25 (23.06.25 - 29.06.25)
 - Design
 - Literatur Recherche
 
