@@ -2,6 +2,7 @@
 - Ordnerstruktur 
 - Styleguide
 - Literatur Recherche
+- User Flow fertig
 
 ## KW 25 (23.06.25 - 29.06.25)
 - Design
