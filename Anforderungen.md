@@ -36,28 +36,28 @@ Eine Anforderung (Requirement) ist nach **IEEE 610.12-1990** definiert als: <br>
 
 ## Nicht-funktionale Anforderungen
 
-- **MILO MUSS fokussierte Elemente sichtbar darstellen und darf sie nicht durch andere Inhalte verdecken.**  
+- **MILO muss fokussierte Elemente sichtbar darstellen und darf sie nicht durch andere Inhalte verdecken.**  
   Der sichtbare Fokusrahmen muss bei einer Bildschirmauflösung von mindestens 1280×800 px in allen Navigationszuständen vollständig sichtbar bleiben.
 
-- **MILO MUSS sicherstellen, dass Formulareingaben keine automatischen Aktionen auslösen.**  
+- **MILO muss sicherstellen, dass Formulareingaben keine automatischen Aktionen auslösen.**  
   Keine Eingabe (z. B. Tastendruck, Auswahl, Fokuswechsel) darf automatisch einen Seitenwechsel, eine Wiedergabe oder eine sonstige Aktion auslösen – es sei denn, dies wurde vorher explizit durch die Nutzer*in bestätigt.
 
-- **MILO MUSS den Tastaturfokus visuell deutlich hervorheben.**  
+- **MILO muss den Tastaturfokus visuell deutlich hervorheben.**  
   Der Fokusindikator muss sich visuell vom Hintergrund abheben (z. B. Kontrast ≥ 3:1), mindestens 2px breit sein und bei jedem fokussierbaren Element klar sichtbar sein.
 
-- **MILO MUSS für alle interaktiven Elemente semantisch korrekte HTML-Tags verwenden (z. B. `<button>` statt `<div>`).**  
+- **MILO muss für alle interaktiven Elemente semantisch korrekte HTML-Tags verwenden (z. B. `<button>` statt `<div>`).**  
   100 % aller interaktiven Bedienelemente im Code verwenden semantisch richtige HTML-Rollen – überprüfbar durch WCAG-Validator (z. B. WAVE oder axe DevTools).
 
-- **MILO SOLLTE nach einem Seitenneuladen den vorherigen Zustand wiederherstellen (sofern technisch möglich).**  
+- **MILO sollte nach einem Seitenneuladen den vorherigen Zustand wiederherstellen (sofern technisch möglich).**  
   Nach einem `Page Reload` wird der zuletzt abgespielte Track inkl. Position in mindestens 80 % der Fälle korrekt wiederhergestellt (getestet mit 5 verschiedenen Beispieldateien).
 
-- **MILO SOLLTE interaktive Bedienelemente mit einer Mindestgröße von 24×24 CSS-Pixeln darstellen.**  
+- **MILO sollte interaktive Bedienelemente mit einer Mindestgröße von 24×24 CSS-Pixeln darstellen.**  
   Alle Buttons und klickbaren Elemente müssen im Browser mindestens 24×24 px groß sein (gemessen mit DevTools).
 
-- **MILO SOLLTE so gestaltet sein, dass eine erstmalige Nutzung ohne externe Geräte und innerhalb von fünf Minuten möglich ist.**  
+- **MILO sollte so gestaltet sein, dass eine erstmalige Nutzung ohne externe Geräte und innerhalb von fünf Minuten möglich ist.**  
   In einem Usability-Test mit 3 Testpersonen mit motorischer Einschränkung darf keine Einrichtung länger als 5 Minuten dauern.
 
-- **MILO WIRD bei Screenreadern alle Bedienelemente korrekt und verständlich beschreiben.**  
+- **MILO wird bei Screenreadern alle Bedienelemente korrekt und verständlich beschreiben.**  
   In Screenreader-Tests mit NVDA und VoiceOver sind alle interaktiven Elemente mit Name, Rolle und Status korrekt auslesbar.
 
 
