@@ -11,4 +11,5 @@ Hier wird der aktuell abgespielte Song visuell hervorgehoben – mit Coverbild, 
 Diese Seite zeigt eine übersichtliche Liste gespeicherter Musiktitel. Jeder Titel ist in einem dunkelgrünen Block mit Titel, Interpret und Spieldauer dargestellt, ergänzt durch Buttons zum Hoch-/Runterverschieben und Entfernen. Oben rechts gibt es Navigationselemente wie „Über uns“ und „Anleitung“, unten einen Button zum „Titel hinzufügen“. Die Gestaltung ist schlicht, kontrastreich und gut strukturiert.
 
 ## Styleguide
-![styleguide](https://github.com/user-attachments/assets/cf1e2d49-5ff8-4c38-837e-635a1c2b1c64)
+![styleguide](https://github.com/user-attachments/assets/4c2b60e1-f37e-47ba-b7b6-54c9934bf4c0)
+
