@@ -1,8 +1,11 @@
 ## KW 25 (23.06.25 - 29.06.25)
-- Ordnerstruktur 
-- Styleguide
-- Literatur Recherche
 - User Flow fertig
+- Styleguide
+- Design Feinschliff
+
+## KW 25 (23.06.25 - 29.06.25)
+- Ordnerstruktur 
+- Literatur Recherche
 
 ## KW 25 (23.06.25 - 29.06.25)
 - Design
