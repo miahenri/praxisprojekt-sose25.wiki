@@ -9,3 +9,6 @@ Hier wird der aktuell abgespielte Song visuell hervorgehoben – mit Coverbild, 
 ## Ansicht Warteschlange
 <img width="1440" alt="warteschlange-ansicht" src="https://github.com/user-attachments/assets/1a8b1699-60de-4766-89f7-ccb7914a6db4" />
 Diese Seite zeigt eine übersichtliche Liste gespeicherter Musiktitel. Jeder Titel ist in einem dunkelgrünen Block mit Titel, Interpret und Spieldauer dargestellt, ergänzt durch Buttons zum Hoch-/Runterverschieben und Entfernen. Oben rechts gibt es Navigationselemente wie „Über uns“ und „Anleitung“, unten einen Button zum „Titel hinzufügen“. Die Gestaltung ist schlicht, kontrastreich und gut strukturiert.
+
+## Styleguide
+![styleguide](https://github.com/user-attachments/assets/cf1e2d49-5ff8-4c38-837e-635a1c2b1c64)
