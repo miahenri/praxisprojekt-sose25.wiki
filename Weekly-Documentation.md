@@ -2,6 +2,8 @@
 - User Flow fertig
 - Styleguide
 - Design Feinschliff
+- UI Player Ansicht
+- POC 1
 
 ## KW 25 (23.06.25 - 29.06.25)
 - Ordnerstruktur 
