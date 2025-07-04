@@ -1,4 +1,4 @@
-## KW 25 (23.06.25 - 29.06.25)
+## KW 25 (30.06.25 - 06.07.25)
 - User Flow fertig
 - Styleguide
 - Design Feinschliff
