@@ -1,29 +1,36 @@
-## KW 25 (30.06.25 - 06.07.25)
+## KW 30 (21.07.25 - 27.07.25)
+- POC 1
+- Frontend Player Ansicht (Button Funktionen)
+
+## KW 29 (14.07.25 - 20.07.25)
+- Literaturrecherche
+
+## KW 28 (07.07.25 - 06.07.25)
 - User Flow fertig
 - Styleguide
 - Design Feinschliff
 - UI Player Ansicht
-- POC 1
+- POC 3
 
-## KW 25 (23.06.25 - 29.06.25)
+## KW 27 (30.06.25 - 06.07.25)
 - Ordnerstruktur 
-- Literatur Recherche
+- Literaturrecherche
 
-## KW 25 (23.06.25 - 29.06.25)
+## KW 26 (23.06.25 - 29.06.25)
 - Design
 - Literatur Recherche
 
-## KW 24 (16.06.25 - 22.06.25)
+## KW 25 (16.06.25 - 22.06.25)
 - Literaturrecherche
 - Überarbeitung Anforderungen
 - Design
 
-## KW 23 (09.06.25 - 15.06.25)
+## KW 24 (09.06.25 - 15.06.25)
 - Literaturrecherche
 - Überarbeitung User Flows
 - Überarbeitung POCs
 
-## KW 22 (02.06.25 - 08.06.25)
+## KW 23 (02.06.25 - 08.06.25)
 - Low-Fidelity-Prototyp (erster Entwurf)
 - ADRs
 - Literaturrecherche
