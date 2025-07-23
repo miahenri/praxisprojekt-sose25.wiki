@@ -25,26 +25,31 @@
   *Zentrale Interessensgruppen und ihre Anforderungen*
 - [Personas](./Personas)  
   *Repräsentative Nutzerprofile zur Zielgruppenmodellierung*
+- [User Flow](./User-Flow)  
+  *Nutzerinteraktionen und Seitenstruktur im Überblick*
 
 ### Technische Umsetzung
 - [Architecture Decision Records (ADRs)](./Architecture-Decision-Records)  
   *Architekturentscheidungen für zentrale technische Aspekte*
 - [Proof of Concepts (POCs)](./Proof-of-Concepts)  
   *Machbarkeitsnachweise für zentrale Systemfunktionen*
+- [Design](./Design)  
+  *UI, Gestaltungsprinzipien und visuelle Umsetzung*
 
 ### Projektmanagement & Doku
 - [Weekly Documentation](./Weekly-Documentation)  
   *Wöchentliche Fortschritte, Reflexionen und Statusberichte*
 - [Commit Guidelines](./Commit-Guidelines)  
   *Standards für Versionsverwaltung und Commit-Nachrichten*
+- [Literatur und Quellen](./Literatur-und-Quellen)  
+  *Fachliche Referenzen, WCAG-Dokumente, weiterführende Inhalte*
 
 ---
 
 ## Nächste Schritte (Platzhalter für geplante Seiten)
-- User Flow & Mockups  
 - Testing & Evaluation  
 - Projektdokumentation & Abschlussbericht  
 
 ---
 
-> Letztes Update: 03. Juni 2025
+> Letztes Update: 23. Juli 2025
