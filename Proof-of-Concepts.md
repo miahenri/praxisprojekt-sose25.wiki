@@ -72,6 +72,59 @@ Ein zugänglicher Musikplayer muss jederzeit zuverlässig anzeigen, in welchem Z
 
 ---
 
+## POC 4 – Auslesen und Anzeigen von Metadaten (Artist, Titel, Albumcover) _(Hinzugefügt)_
+
+### Herausforderung und Lösung
+Lokale Audiodateien beinhalten in der Regel eingebettete Metadaten (ID3-Tags), die wichtige Informationen wie Titel, Interpret oder Albumcover enthalten. Diese Daten stehen jedoch nicht automatisch im Browser zur Verfügung. Ziel war es, diese Daten clientseitig auszulesen und dynamisch in die Player-Oberfläche einzubetten – ohne Backend oder Server-Parsing.
+
+Die Lösung erfolgte durch den Einsatz der JavaScript-Bibliothek `jsmediatags`, die direkt im Browser MP3-Metadaten auslesen kann. Beim Einlesen einer Datei werden Titel, Interpret und ggf. das Albumcover extrahiert und im UI angezeigt.
+
+### Was wird benötigt?
+- Einbindung von [jsmediatags](https://github.com/aadsm/jsmediatags)
+- Zugriff auf die lokale Datei via `FileReader` oder `URL.createObjectURL`
+- Dynamische Aktualisierung von DOM-Elementen mit den gelesenen Tags
+- Fallback-Mechanismus für fehlende Daten (z. B. „Unbekannter Titel“)
+
+### Erfolgskriterien
+- Bei Auswahl einer MP3-Datei werden Titel und Interpret korrekt angezeigt
+- Wenn vorhanden, wird das Albumcover gerendert
+- Bei fehlenden Daten werden sinnvolle Platzhalter verwendet
+- Die Informationen bleiben bis zur Auswahl eines neuen Tracks sichtbar
+
+### Fehlerkriterien
+- Anzeige bleibt leer, obwohl Daten vorhanden wären
+- Browser wirft Sicherheitsfehler (z. B. wegen fehlender Blob-Rechte)
+- Albumcover wird nicht korrekt dekodiert (z. B. fehlerhafte Base64-Konvertierung)
+- UI-Elemente bleiben veraltet oder inkonsistent nach Track-Wechsel
+
+---
+
+## POC 5 – Warteschlangenlogik und persistente Wiedergabe (SPA-Integration) _(Hinzugefügt)_
+
+### Herausforderung und Lösung
+Ein einfacher Musikplayer lädt standardmäßig nur eine Datei zurzeit. Ziel war es jedoch, eine echte Warteschlangenfunktion zu integrieren, bei der mehrere Songs hintereinander geladen, verwaltet und abgespielt werden können – **ohne erneut vom Nutzer ausgewählt werden zu müssen**. Zusätzlich sollte beim Seitenwechsel (z. B. zur Warteschlangenübersicht) die Musik weiterlaufen oder mindestens die Wiedergabeposition erhalten bleiben.
+
+Die Lösung bestand darin, die Anwendung zu einer **Single Page Application (SPA)** umzubauen. Dadurch blieb der JavaScript-Zustand beim Seitenwechsel erhalten, und UI-Ansichten konnten dynamisch getauscht werden. Die Warteschlange wurde als `queue[]` im Speicher gehalten, mit Unterstützung für Sortierung, Löschen und Markierung des aktuellen Titels.
+
+### Was wird benötigt?
+- Dateiauswahl mit `multiple`-Unterstützung für mehrere MP3-Dateien
+- Speicherung der Warteschlange in einem globalen Array (`queue`)
+- Verwaltung des aktiven Index und Weitergabe an `loadTrack()`
+- Umschalten der Views (Player <–> Warteschlange) über `display: none/block`
+- Lokale Speicherung (`localStorage`) der aktuellen Position und Metadaten
+
+### Erfolgskriterien
+- Mehrere Songs können auf einmal ausgewählt und in der Warteschlange angezeigt werden
+- Titel lassen sich per Buttons hoch-/runterschieben oder löschen
+- Nach einem Seitenwechsel bleibt der Track erhalten
+- Die aktuelle Position innerhalb des Songs wird im `localStorage` gespeichert und bei erneutem Laden automatisch wiederhergestellt
+
+### Fehlerkriterien
+- Songs müssen nach Seitenwechsel neu ausgewählt werden (bei fehlender SPA-Logik)
+- Die Reihenfolge in der Warteschlange wird nicht korrekt aktualisiert
+- Unklarer Zustand bei Entfernen des aktuell laufenden Songs
+- UI-Elemente (z. B. Fortschrittsanzeige) stimmen nicht mit der aktuellen Wiedergabe überein
+
 
 # Veraltete POCs
 ### 1 – Tastaturbasierte Wiedergabesteuerung
